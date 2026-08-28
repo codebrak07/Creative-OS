@@ -1,7 +1,7 @@
 'use client'
 
 import React, { createContext, useCallback, useContext, useMemo, useRef } from 'react'
-import type { ComponentProps, ReactNode } from 'react'
+import type { ReactNode, MouseEvent, AnchorHTMLAttributes } from 'react'
 import { useRouter } from 'next/navigation'
 import { Canvas, useFrame } from '@react-three/fiber'
 import * as THREE from 'three'
@@ -100,13 +100,13 @@ export function useTransition(): TransitionContextType {
   return ctx
 }
 
-interface ShaderPlaneProps {
+export interface ShaderPlaneProps {
   progress: { value: number }
   colorA?: string
   colorB?: string
 }
 
-function ShaderPlane({ progress, colorA = '#0f766e', colorB = '#99f6e4' }: ShaderPlaneProps) {
+export function ShaderPlane({ progress, colorA = '#0f766e', colorB = '#99f6e4' }: ShaderPlaneProps) {
   const mat = useRef<THREE.ShaderMaterial>(null!)
 
   const uniforms = useMemo(() => ({
@@ -203,8 +203,8 @@ export function homeToAboutPageTrans({
           zIndex: zIndex,
           pointerEvents: 'none',
         }}
-        onCreated={({ gl }) => {
-          if (gl.domElement) {
+        onCreated={({ gl }: { gl: THREE.WebGLRenderer }) => {
+          if (gl?.domElement) {
             gl.domElement.style.pointerEvents = 'none'
           }
         }}
@@ -223,8 +223,10 @@ export function homeToAboutPageTrans({
 export const TransitionProvider = homeToAboutPageTrans
 export const ShaderPageTransition = homeToAboutPageTrans
 
-export interface TransitionLinkProps extends ComponentProps<'a'> {
+export interface TransitionLinkProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
   href: string
+  onClick?: (e: MouseEvent<HTMLAnchorElement>) => void
+  children?: ReactNode
 }
 
 /**
@@ -237,7 +239,7 @@ export function TransitionLink({ href, onClick, children, ...rest }: TransitionL
     <a
       href={href}
       {...rest}
-      onClick={(e) => {
+      onClick={(e: MouseEvent<HTMLAnchorElement>) => {
         e.preventDefault()
         onClick?.(e)
         navigate(href)
