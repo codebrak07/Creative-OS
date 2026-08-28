@@ -55,6 +55,7 @@ performance-safe, and tested against 14_DESIGN_ANTI_PATTERNS.
 | Magnetic | motion/Magnetic | strength, ease | ease-sovereign | Magnet cursor helper wrapper |
 | SectionTransition | motion/SectionTransition | type, direction, active, onComplete | color-accent, color-canvas, z-transition | Section transition curtains and wipes |
 | PageTransition | motion/PageTransition | trigger, mode, onStart, onComplete | color-canvas-cool, z-transition | Full-screen wipe transition between routes |
+| homeToAboutPageTrans | motion/homeToAboutPageTrans | colorA, colorB, duration, swapDelay, zIndex | color-accent, color-canvas, z-transition | WebGL FBM domain-warped noise sweep transition across routes |
 
 ## Interaction Components
 | Component | Path | Key Props | Tokens Used | When to use |

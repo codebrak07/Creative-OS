@@ -15,6 +15,7 @@ Transitions bridge the gap between static pages, making the entire website exper
 ## 3. Implementation Details
 * **SectionTransition**: Section-level wipes, curtain slides, clipping reveals, and slides using GSAP timelines.
 * **PageTransition**: Router-ready page transitions that control viewport overlay sheets.
+* **homeToAboutPageTrans / ShaderPageTransition**: WebGL/R3F domain-warped FBM noise wipe transition across route changes with dual-color interpolation, edge glow, and pointer-events immunity.
 
 ---
 
@@ -25,3 +26,7 @@ Transitions bridge the gap between static pages, making the entire website exper
 
 ### Locomotive
 - [DIRECT] Locomotive → scroll-choreographed curves → Transition System → Configure entrance transition curves to match page scroll initialization.
+
+### Active Theory
+- [DIRECT] Active Theory → WebGL shader transitions → Transition System → Apply domain-warped noise shaders for seamless full-viewport route transitions.
+

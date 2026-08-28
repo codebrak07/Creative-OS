@@ -728,6 +728,7 @@ server.setRequestHandler(ListResourcesRequestSchema, async () => ({
     { uri: 'cos://tokens',       name: 'Design Tokens',       mimeType: 'application/json', description: 'Tokens index JSON' },
     { uri: 'cos://registry',     name: 'Knowledge Registry',  mimeType: 'application/json', description: 'Registry index JSON' },
     { uri: 'cos://benchmarks',   name: 'Studio Benchmarks',   mimeType: 'application/json', description: 'Benchmarks DB' },
+    { uri: 'cos://patterns',     name: 'Animation Patterns',  mimeType: 'application/json', description: 'Patterns index JSON' },
   ],
 }))
 
@@ -736,6 +737,7 @@ server.setRequestHandler(ReadResourceRequestSchema, async (request) => {
     'cos://tokens':     'tokens/35_DESIGN_TOKENS.json',
     'cos://registry':   'registry/index.json',
     'cos://benchmarks': 'benchmarks/index.json',
+    'cos://patterns':   'patterns/index.json',
   }
   const file = map[request.params.uri]
   const text = file ? fileCache.read(join(COS_ROOT, file)) : 'Resource not found'
