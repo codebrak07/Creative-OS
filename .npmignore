@@ -1,0 +1,9 @@
+.git
+.DS_Store
+*.pyc
+__pycache__
+scratch_coverage.py
+verify_traceability.py
+creative-os-mcp/src
+creative-os-mcp/tsconfig.json
+creative-os-mcp/node_modules

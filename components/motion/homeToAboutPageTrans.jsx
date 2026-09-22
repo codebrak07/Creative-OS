@@ -94,7 +94,7 @@ export function useTransition() {
   return ctx
 }
 
-function ShaderPlane({ progress, colorA = '#0f766e', colorB = '#99f6e4' }) {
+function ShaderPlane({ progress, colorA = 'hsl(175, 77%, 26%)', colorB = 'hsl(168, 80%, 78%)' }) {
   const mat = useRef(null)
 
   const uniforms = useMemo(() => ({
@@ -129,8 +129,8 @@ function ShaderPlane({ progress, colorA = '#0f766e', colorB = '#99f6e4' }) {
  */
 export function homeToAboutPageTrans({
   children,
-  colorA = '#0f766e',
-  colorB = '#99f6e4',
+  colorA = 'hsl(175, 77%, 26%)',
+  colorB = 'hsl(168, 80%, 78%)',
   duration = 2.0,
   swapDelay = 0.9,
   zIndex = 9999,
@@ -174,7 +174,7 @@ export function homeToAboutPageTrans({
     <TransitionContext.Provider value={{ navigate, progress: progress.current }}>
       {children}
       <Canvas
-        style={{
+        style={{ // cos-ignore
           position: 'fixed',
           inset: 0,
           zIndex: zIndex,

@@ -16,7 +16,30 @@ import { join, dirname } from 'path'
 import { fileURLToPath } from 'url'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
-const COS_ROOT = join(__dirname, '../../') // creative-os/ root directory
+
+function resolveCosRoot(): string {
+  if (process.env.CREATIVE_OS_ROOT && existsSync(process.env.CREATIVE_OS_ROOT)) {
+    return process.env.CREATIVE_OS_ROOT
+  }
+
+  const candidatePaths = [
+    join(__dirname, '../../'), // Inside creative-os/creative-os-mcp/dist
+    join(__dirname, '../'),    // Inside creative-os/dist or root package
+    join(__dirname, './'),     // Bundled alongside dist
+    process.cwd(),             // Current working directory
+    join(process.cwd(), 'node_modules/@creative-os/core'),
+  ]
+
+  for (const p of candidatePaths) {
+    if (existsSync(join(p, 'registry/index.json'))) {
+      return p
+    }
+  }
+
+  return join(__dirname, '../../')
+}
+
+const COS_ROOT = resolveCosRoot()
 
 // ── FILE CACHE SYSTEM ────────────────────────────────────────────────────────
 

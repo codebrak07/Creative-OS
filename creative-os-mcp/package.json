@@ -10,7 +10,7 @@
     "build": "tsc && chmod +x dist/index.js",
     "dev": "tsx watch src/index.ts",
     "start": "node dist/index.js",
-    "audit": "node dist/scripts/qa-audit.js"
+    "audit": "node ../scripts/qa-audit.js ../components"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.4.1"

@@ -1,0 +1,96 @@
+{
+  "name": "@creative-os/core",
+  "version": "3.0.0",
+  "description": "Creative OS — SOTD-tier design and engineering framework, tokens, components, patterns, and MCP server",
+  "type": "module",
+  "main": "./tokens/tokens.js",
+  "types": "./types/declarations.d.ts",
+  "bin": {
+    "creative-os": "./creative-os-mcp/dist/index.js",
+    "creative-os-mcp": "./creative-os-mcp/dist/index.js"
+  },
+  "exports": {
+    ".": "./tokens/tokens.js",
+    "./tokens": "./tokens/tokens.js",
+    "./tokens.css": "./tokens/tokens.css",
+    "./tokens.json": "./tokens/35_DESIGN_TOKENS.json",
+    "./components/*": "./components/*",
+    "./patterns": "./patterns/index.json",
+    "./benchmarks": "./benchmarks/index.json",
+    "./registry": "./registry/index.json",
+    "./mcp": "./creative-os-mcp/dist/index.js"
+  },
+  "scripts": {
+    "build": "npm --prefix creative-os-mcp run build",
+    "dev": "npm --prefix creative-os-mcp run dev",
+    "start": "node creative-os-mcp/dist/index.js",
+    "audit": "node scripts/qa-audit.js ./components",
+    "perf": "node scripts/perf-check.js ./components",
+    "verify": "python3 verify_traceability.py",
+    "prepublishOnly": "npm run build && npm run audit"
+  },
+  "files": [
+    "tokens",
+    "types",
+    "components",
+    "patterns",
+    "benchmarks",
+    "registry",
+    "prompts",
+    "memory",
+    "scripts",
+    "creative-os-mcp/dist",
+    "creative-os-mcp/package.json",
+    "architecture",
+    "design",
+    "interaction",
+    "libraries",
+    "motion",
+    "review",
+    "strategy",
+    "systems",
+    "00_CREATIVE_OS_INDEX.md",
+    "PROJECT_BRIEF_TEMPLATE.md",
+    "knowledge_graph.json",
+    "README.md",
+    ".antigravityrules",
+    ".claudecoderules",
+    ".cursorrules",
+    ".windsurfrules"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.11.24",
+    "@types/react": "^18.2.55",
+    "@types/three": "^0.161.2",
+    "typescript": "5.3.3"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "three": ">=0.150.0",
+    "gsap": ">=3.12.0"
+  },
+  "peerDependenciesMeta": {
+    "react": { "optional": true },
+    "three": { "optional": true },
+    "gsap": { "optional": true }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "creative-os",
+    "design-system",
+    "design-tokens",
+    "awwwards",
+    "sotd",
+    "mcp",
+    "three.js",
+    "gsap"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
