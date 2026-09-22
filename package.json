@@ -6,8 +6,8 @@
   "main": "./tokens/tokens.js",
   "types": "./types/declarations.d.ts",
   "bin": {
-    "creative-os": "./creative-os-mcp/dist/index.js",
-    "creative-os-mcp": "./creative-os-mcp/dist/index.js"
+    "creative-os": "creative-os-mcp/dist/index.js",
+    "creative-os-mcp": "creative-os-mcp/dist/index.js"
   },
   "exports": {
     ".": "./tokens/tokens.js",
@@ -73,9 +73,15 @@
     "gsap": ">=3.12.0"
   },
   "peerDependenciesMeta": {
-    "react": { "optional": true },
-    "three": { "optional": true },
-    "gsap": { "optional": true }
+    "react": {
+      "optional": true
+    },
+    "three": {
+      "optional": true
+    },
+    "gsap": {
+      "optional": true
+    }
   },
   "publishConfig": {
     "access": "public"
