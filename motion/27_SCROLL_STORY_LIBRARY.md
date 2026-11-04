@@ -1,6 +1,6 @@
 # 27_SCROLL_STORY_LIBRARY: Scroll Storytelling Blueprints
 
-This document details 4 scroll storytelling sequence components designed to combine text content, media displays, and numerical stats into single scroll-linked layouts.
+This document details 5 scroll storytelling sequence components designed to combine text content, media displays, and numerical stats into single scroll-linked layouts.
 
 ---
 
@@ -385,6 +385,132 @@ Using static CSS sticky properties prevents continuous DOM measuring calculation
 
 ### Mobile Fallback
 The grid wraps to a single column on mobile, placing description blocks above their respective media elements.
+
+---
+
+## 5. Sequence 5: The Agency-Like Pinned 3D Card-Cycle & Horizontal Statement (`agencylikeui.md`)
+
+An advanced scroll sequence documented in `strategy/agencylikeui.md`: a pinned viewport section where scrolling simultaneously translates a massive display statement across the X-axis while rotating a multi-faceted 3D card around the Y-axis to swap key quantitative proof points and recolor the hero asset.
+
+### Dependencies
+
+```bash
+npm install gsap @studio-freight/lenis
+```
+
+### Complete Code
+
+```jsx
+// components/motion/AyzZCardCycleSequence.jsx
+import React, { useEffect, useRef } from 'react'
+import gsap from 'gsap'
+import ScrollTrigger from 'gsap/ScrollTrigger'
+
+gsap.registerPlugin(ScrollTrigger)
+
+export function AyzZCardCycleSequence({
+  statement = "Performance scales in careful steps while we watch returns hold firm...",
+  metrics = [
+    { label: "Cost Per Acquisition", value: "$18 CAC", sub: "Averaging across client roster", color: "#FACC15" },
+    { label: "Monthly Signups Rate", value: "290+/m", sub: "Organic & paid conversion", color: "#FB923C" },
+    { label: "Search Impression Share", value: "65%+", sub: "Dominating category search", color: "#EF4444" }
+  ]
+}) {
+  const containerRef = useRef(null)
+  const statementTrackRef = useRef(null)
+  const cardRef = useRef(null)
+
+  useEffect(() => {
+    const container = containerRef.current
+    if (!container) return
+
+    const ctx = gsap.context(() => {
+      const tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: container,
+          start: 'top top',
+          end: '+=3500',
+          pin: true,
+          scrub: 0.8,
+          anticipatePin: 1,
+        }
+      })
+
+      // 1. Horizontal statement translation
+      tl.to(statementTrackRef.current, {
+        x: '-65%',
+        ease: 'none',
+      }, 0)
+
+      // 2. 3D Card rotation steps (cycling faces)
+      tl.to(cardRef.current, {
+        rotationY: 90,
+        duration: 0.4,
+        ease: 'power2.in',
+      }, 0.2)
+      .to(cardRef.current, {
+        rotationY: 0,
+        duration: 0.4,
+        ease: 'power2.out',
+      }, 0.6)
+      .to(cardRef.current, {
+        rotationY: 90,
+        duration: 0.4,
+        ease: 'power2.in',
+      }, 1.2)
+      .to(cardRef.current, {
+        rotationY: 0,
+        duration: 0.4,
+        ease: 'power2.out',
+      }, 1.6)
+      .to(cardRef.current, {
+        rotationY: 90,
+        duration: 0.4,
+        ease: 'power2.in',
+      }, 2.2)
+      .to(cardRef.current, {
+        rotationY: 0,
+        scale: 3.5,
+        opacity: 0,
+        duration: 0.6,
+        ease: 'power3.inOut',
+      }, 2.6)
+
+    }, container)
+
+    return () => ctx.revert()
+  }, [])
+
+  return (
+    <section ref={containerRef} className="relative w-full h-screen overflow-hidden bg-white flex items-center justify-center">
+      <div 
+        ref={statementTrackRef} 
+        className="absolute whitespace-nowrap text-[14vw] font-serif tracking-tight text-neutral-900 pointer-events-none select-none z-10 pl-[50vw]"
+      >
+        {statement}
+      </div>
+
+      <div className="relative z-20 perspective-1000">
+        <div 
+          ref={cardRef} 
+          className="w-[320px] h-[480px] rounded-3xl p-8 shadow-2xl flex flex-col justify-between transform-style-3d bg-amber-400 border border-amber-300"
+        >
+          <div className="text-xs font-mono uppercase tracking-widest text-neutral-900">
+            {metrics[0].label}
+          </div>
+          <div className="my-auto text-center">
+            <div className="text-5xl font-serif font-bold text-neutral-950">
+              {metrics[0].value}
+            </div>
+            <div className="text-xs text-neutral-800 font-medium mt-2">
+              {metrics[0].sub}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
 
 ---
 

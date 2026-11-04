@@ -17,6 +17,7 @@ All components of the COS are registered with designated priority, criticality, 
 | **42_CREATIVE_INTELLIGENCE_SYSTEM** | [strategy/42_CREATIVE_INTELLIGENCE_SYSTEM.md](file:///Users/brak/Desktop/help ide/creative-os/strategy/42_CREATIVE_INTELLIGENCE_SYSTEM.md) | 92 | 95 | Eager | Core |
 | **38_DESIGN_RESEARCH_SYSTEM** | [strategy/38_DESIGN_RESEARCH_SYSTEM.md](file:///Users/brak/Desktop/help ide/creative-os/strategy/38_DESIGN_RESEARCH_SYSTEM.md) | 90 | 92 | Eager | Core |
 | **43_PROJECT_KICKOFF_SYSTEM** | [strategy/43_PROJECT_KICKOFF_SYSTEM.md](file:///Users/brak/Desktop/help ide/creative-os/strategy/43_PROJECT_KICKOFF_SYSTEM.md) | 90 | 90 | Eager | High |
+| **44_AGENCYLIKE_UI** | [strategy/agencylikeui.md](file:///Users/brak/Desktop/help ide/creative-os/strategy/agencylikeui.md) | 88 | 92 | Eager | High |
 | **15_BRAND_STRATEGY_OS** | [strategy/15_BRAND_STRATEGY_OS.md](file:///Users/brak/Desktop/help ide/creative-os/strategy/15_BRAND_STRATEGY_OS.md) | 90 | 92 | Eager | Core |
 | **07_STORYTELLING_SYSTEM** | [strategy/07_STORYTELLING_SYSTEM.md](file:///Users/brak/Desktop/help ide/creative-os/strategy/07_STORYTELLING_SYSTEM.md) | 90 | 90 | Eager | Core |
 | **40_EXPERIENCE_ARCHITECTURE_SYSTEM** | [strategy/40_EXPERIENCE_ARCHITECTURE_SYSTEM.md](file:///Users/brak/Desktop/help ide/creative-os/strategy/40_EXPERIENCE_ARCHITECTURE_SYSTEM.md) | 90 | 92 | Eager | Core |

@@ -5,17 +5,20 @@ Most business websites list features in a random sequence. This fails to capture
 
 ---
 
-## 2. The Five Cinematic Beats
-1. **The Hook (Intro)**: Present the differentiator immediately using bold typography and vast space.
-2. **The Tension (Problem)**: Introduce the market's standard limits or visual noise.
-3. **The Reveal (Solution)**: Introduce the product's interface or core differentiator.
-4. **The Proof (Validation)**: Showcase high-fidelity case studies or quantitative metrics.
-5. **The Gateway (Action)**: Transition the user to high-intent steps without typical CTA buttons.
+## 2. The Six Cinematic Beats (Extended with Agency-Like UI Model — `agencylikeui.md`)
+1. **The Hook (Intro)**: Present the differentiator and establish the physical brand motif immediately using bold typography and vast space.
+2. **The Tension (Problem)**: Introduce the market's standard limits or visual noise (emotional dark inversion).
+3. **The Reveal (Solution)**: Introduce the product's interface or core differentiator through shared-element continuity.
+4. **The Proof (Validation)**: Showcase high-fidelity case studies or quantitative metrics (high-velocity warm panels).
+5. **The Method (Process)**: Provide clear, low-velocity rational transparency (SVG path or phased architecture).
+6. **The Motif Resolution (Closure)**: Transition to low-pressure action while resolving the physical brand metaphor introduced in Beat 1.
 
 ---
 
-## 3. Narrative Pacing Guidelines
+## 3. Narrative Pacing & Luminance Oscillation Guidelines
 * **Read Time Pacing**: Restrict each cinematic section to under 150 words of total copy.
+* **Luminance Oscillation**: Alternate light rational zones (Hero: L~195, Process: L~215) with dark emotional zones (Problem: L~100, Footer: L~78) and saturated proof chambers (Case Studies: L~155). High-velocity showcases must always be bracketed by contemplative, low-motion zones.
+* **Shared-Element Persistence**: Never unmount the primary brand asset on scroll. Morph it from hero protagonist into docked proof cards or framing devices across the narrative arc.
 * **Choreography Shifts**: Use scroll triggers to fade copy block paragraphs sequentially, preventing users from skimming past key brand messages.
 
 ---

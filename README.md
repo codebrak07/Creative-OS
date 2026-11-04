@@ -1,5 +1,22 @@
 # Creative Operating System (COS)
 
+[![npm version](https://img.shields.io/npm/v/@creative-os/core.svg)](https://www.npmjs.com/package/@creative-os/core?activeTab=versions)
+[![npm](https://img.shields.io/npm/dt/@creative-os/core.svg)](https://www.npmjs.com/package/@creative-os/core)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://www.npmjs.com/package/@creative-os/core)
+
+> **Published on npm:** [`@creative-os/core`](https://www.npmjs.com/package/@creative-os/core?activeTab=versions) (v3.0.0)  
+> High-discipline, metadata-driven design and engineering framework, tokens, components, patterns, and MCP server.
+
+```bash
+# Install via npm
+npm install @creative-os/core
+
+# Or pnpm / yarn / bun
+pnpm add @creative-os/core
+yarn add @creative-os/core
+bun add @creative-os/core
+```
+
 Creative OS is a high-discipline, metadata-driven design and engineering framework engineered to systematically eliminate generic, template-driven user interfaces in favor of editorial, visually differentiated digital products. By establishing a unified registry of design tokens, development paradigms, and empirical agency benchmarks, the system provides creative teams with the strategic blueprints, visual constraints, and pre-release audit systems required to deliver Awwwards-tier visual craft and measurable business authority.
 
 ## Overview
@@ -13,6 +30,44 @@ This framework solves these coordination failures by:
 * Providing role-based review gates to ensure that visual craftsmanship and code quality remain aligned with client business objectives.
 
 The system is designed for multi-disciplinary product teams, including designers, developers, brand strategists, creative directors, and founders, who aim to build digital experiences that establish category dominance and justify premium pricing models.
+
+## NPM Package: `@creative-os/core`
+
+Creative OS is published and versioned on npm as [`@creative-os/core`](https://www.npmjs.com/package/@creative-os/core?activeTab=versions).
+
+### Installation
+
+```bash
+npm install @creative-os/core
+# or
+pnpm add @creative-os/core
+# or
+yarn add @creative-os/core
+# or
+bun add @creative-os/core
+```
+
+### What's Exported
+
+| Subpath / Export | Purpose |
+| :--- | :--- |
+| `@creative-os/core` / `@creative-os/core/tokens` | JavaScript/ESM design tokens export |
+| `@creative-os/core/tokens.css` | Importable CSS variables (`--color-*`, `--font-*`, `--space-*`) |
+| `@creative-os/core/tokens.json` | Programmatic raw JSON design tokens |
+| `@creative-os/core/components/*` | Lightweight, accessible, zero-bloat UI components |
+| `@creative-os/core/patterns` | Production animation and interaction blueprints |
+| `@creative-os/core/benchmarks` | Empirical studio profiles and benchmark decision matrix |
+| `@creative-os/core/mcp` | Integrated Model Context Protocol (MCP) server |
+
+### Using Tokens in Projects
+
+```javascript
+// In your application root / layout
+import '@creative-os/core/tokens.css';
+import { tokens } from '@creative-os/core';
+
+console.log(tokens.colors.obsidian); // Access design token constants
+```
 
 ## Core Philosophy
 
@@ -110,7 +165,8 @@ creative-os/
 │   ├── 39_BUSINESS_STRATEGY_SYSTEM.md
 │   ├── 40_EXPERIENCE_ARCHITECTURE_SYSTEM.md
 │   ├── 42_CREATIVE_INTELLIGENCE_SYSTEM.md
-│   └── 43_PROJECT_KICKOFF_SYSTEM.md
+│   ├── 43_PROJECT_KICKOFF_SYSTEM.md
+│   └── agencylikeui.md (44_AGENCYLIKE_UI.md)
 └── tokens/
     ├── 35_DESIGN_TOKENS.json
     └── 35_DESIGN_TOKENS.md
@@ -473,6 +529,14 @@ creative-os/
 * **Dependencies**: [38_DESIGN_RESEARCH_SYSTEM.md](file:///Users/brak/Desktop/help%20ide/creative-os/strategy/38_DESIGN_RESEARCH_SYSTEM.md).
 * **Usage**: Structure discovery workshops during week 1.
 
+### 44_AGENCYLIKE_UI (`agencylikeui.md`)
+* **Purpose**: Codifies agency-tier storytelling, scroll-continuous shared-element transitions, the motif loop lifecycle, and luminance oscillation.
+* **Key Responsibilities**: Enforcing the 6th cinematic narrative beat (Motif Resolution), shared-element persistence across scroll boundaries, luminance/emotional pacing (0–255 scale), physical skeuomorphic hybrid components, and developer handoff specs.
+* **Inputs**: Client video captures, Framer DOM/asset bundles, and high-fidelity interaction prototypes.
+* **Outputs**: Production-grade GSAP/Framer Motion blueprints, luminance rhythm maps, and motion handoff packages.
+* **Dependencies**: [07_STORYTELLING_SYSTEM.md](file:///Users/brak/Desktop/help%20ide/creative-os/strategy/07_STORYTELLING_SYSTEM.md), [05_MOTION_SYSTEM.md](file:///Users/brak/Desktop/help%20ide/creative-os/motion/05_MOTION_SYSTEM.md), [27_SCROLL_STORY_LIBRARY.md](file:///Users/brak/Desktop/help%20ide/creative-os/motion/27_SCROLL_STORY_LIBRARY.md).
+* **Usage**: Reference when building award-winning narrative agency websites and scroll-linked product reveals.
+
 ### 44_SYSTEM_PROMPTS_LIBRARY
 * **Purpose**: Stores reusable system prompts for development.
 * **Key Responsibilities**: Exporting developer configurations, copy guidelines, and QA rules.
@@ -625,18 +689,42 @@ Conduct a pre-release review using the scorecard in [21_AWWWARDS_EVALUATION_SYST
 
 ## MCP Server Integration
 
-Creative OS is wrapped in a Model Context Protocol (MCP) server, allowing you to access all guidelines, tokens, pattern libraries, and automated checkers directly in your AI IDE (such as Claude Code, Cursor, or Windsurf).
+Creative OS is wrapped in a Model Context Protocol (MCP) server, allowing you to access all guidelines, tokens, pattern libraries, and automated checkers directly in your AI IDE (such as Claude Code, Cursor, Windsurf, or Antigravity).
 
-### Quick Start
+### Instant Launch (via NPX — Recommended)
+
+No cloning required. Connect the published package directly into your IDE's MCP configuration (`claude_desktop_config.json`, `.cursor/mcp.json`, etc.):
+
+```json
+{
+  "mcpServers": {
+    "creative-os": {
+      "command": "npx",
+      "args": ["-y", "@creative-os/core"]
+    }
+  }
+}
+```
+
+### Local Development / Monorepo Start
+
 1. Navigate to `/creative-os/creative-os-mcp/`
 2. Install dependencies and compile:
    ```bash
    npm install
    npm run build
    ```
-3. Connect the MCP server in your IDE configuration by adding the following server config:
-   - **Command:** `node`
-   - **Args:** `["/absolute/path/to/creative-os/creative-os-mcp/dist/index.js"]`
+3. Connect the compiled server in your IDE configuration:
+   ```json
+   {
+     "mcpServers": {
+       "creative-os": {
+         "command": "node",
+         "args": ["/absolute/path/to/creative-os/creative-os-mcp/dist/index.js"]
+       }
+     }
+   }
+   ```
 
 ### Available Tools
 1. `cos_activate`: Activate senior creative technologist mode.
