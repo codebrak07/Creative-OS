@@ -1,6 +1,6 @@
 {
   "name": "@creative-os/core",
-  "version": "3.1.1",
+  "version": "3.1.2",
   "description": "Creative OS — SOTD-tier design and engineering framework, tokens, components, patterns, and MCP server",
   "type": "module",
   "main": "./tokens/tokens.js",
@@ -49,6 +49,7 @@
     "review",
     "strategy",
     "systems",
+    "agencylikeui.md",
     "00_CREATIVE_OS_INDEX.md",
     "PROJECT_BRIEF_TEMPLATE.md",
     "knowledge_graph.json",
@@ -68,9 +69,9 @@
     "typescript": "5.3.3"
   },
   "peerDependencies": {
+    "gsap": ">=3.12.0",
     "react": ">=18.0.0",
-    "three": ">=0.150.0",
-    "gsap": ">=3.12.0"
+    "three": ">=0.150.0"
   },
   "peerDependenciesMeta": {
     "react": {
