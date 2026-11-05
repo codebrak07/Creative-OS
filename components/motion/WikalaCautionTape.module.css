@@ -1,0 +1,45 @@
+.tapeContainer {
+  position: absolute;
+  left: -5%;
+  width: 110%;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 0.55em 0;
+  background-color: var(--color-accent, hsl(43, 100%, 50%));
+  color: hsl(30, 20%, 7%);
+  font-family: var(--font-display-sans, sans-serif);
+  font-weight: 800;
+  font-size: clamp(1rem, 2.2vw, 2.5rem);
+  letter-spacing: var(--tracking-wide, 0.05em);
+  line-height: var(--leading-tight, 1.1);
+  box-shadow: 0 10px 30px hsla(0, 0%, 0%, 0.25);
+  pointer-events: none;
+  user-select: none;
+}
+
+.tapeTrack {
+  display: inline-block;
+  animation: marqueeTape 24s linear infinite;
+  will-change: transform;
+}
+
+@keyframes marqueeTape {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+:focus-visible {
+  outline: 2px solid hsl(43, 100%, 50%);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tapeTrack {
+    animation: none;
+  }
+}
+

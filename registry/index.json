@@ -142,5 +142,9 @@
   "submission_guide": {
     "path": "review/SUBMISSION_GUIDE.md",
     "tags": ["review", "submission", "awards"]
+  },
+  "agencylike_ui": {
+    "path": "strategy/agencylikeui.md",
+    "tags": ["strategy", "motion", "agency", "storytelling", "scrollytelling", "reverse-engineering"]
   }
 }

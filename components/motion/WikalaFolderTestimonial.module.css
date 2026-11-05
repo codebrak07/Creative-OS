@@ -1,0 +1,112 @@
+.folderWrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3.4 / 1;
+  cursor: pointer;
+  outline: none;
+}
+
+.folderWrapper:focus-visible .folderBody {
+  outline: 2px solid hsl(43, 100%, 50%);
+  outline-offset: 4px;
+}
+
+.folderTab {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 2.2rem;
+  padding: 0 1.75rem 0 1rem;
+  background-color: hsl(30, 20%, 8%);
+  color: hsl(43, 100%, 50%);
+  border-radius: var(--radius-lg, 16px) var(--radius-lg, 16px) 0 0;
+  clip-path: polygon(0 0, 85% 0, 100% 100%, 0 100%);
+  display: flex;
+  align-items: center;
+  font-family: var(--font-mono, monospace);
+  font-size: var(--text-caption, 0.75rem);
+  letter-spacing: var(--tracking-wide, 0.05em);
+  z-index: 1;
+}
+
+.folderBody {
+  position: absolute;
+  inset: 2.1rem 0 0;
+  border-radius: 0 var(--radius-lg, 16px) var(--radius-lg, 16px) var(--radius-lg, 16px);
+  background-color: hsl(30, 20%, 8%);
+  overflow: hidden;
+  box-shadow: 0 15px 35px hsla(0, 0%, 0%, 0.35);
+}
+
+.folderSheet {
+  position: absolute;
+  inset: 0.6rem 0.9rem 0;
+  margin: 0;
+  padding: 1.25rem 1.5rem;
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(30, 20%, 8%);
+  border-radius: var(--radius-md, 8px) var(--radius-md, 8px) 0 0;
+  font-family: var(--font-body, sans-serif);
+  font-size: var(--text-body, 1rem);
+  line-height: var(--leading-snug, 1.25);
+  transform: translateY(45%);
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 5;
+}
+
+.folderPocket {
+  position: absolute;
+  inset: 24% 0 0;
+  padding: 1rem 1.25rem;
+  background: radial-gradient(ellipse at 50% 10%, hsl(52, 100%, 82%) 0%, hsl(43, 100%, 50%) 65%, hsl(40, 95%, 44%) 100%);
+  color: hsl(30, 20%, 8%);
+  border-radius: var(--radius-md, 8px) var(--radius-md, 8px) 0 0;
+  transform: translateY(0%);
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.pocketHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--text-caption, 0.75rem);
+  font-weight: 600;
+  letter-spacing: var(--tracking-wider, 0.1em);
+  text-transform: uppercase;
+}
+
+.pocketName {
+  font-family: var(--font-display-serif, serif);
+  font-size: var(--text-body-lg, 1.2rem);
+  font-weight: 700;
+  line-height: var(--leading-tight, 1.1);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pocketRole {
+  font-size: var(--text-caption, 0.75rem);
+  opacity: 0.85;
+}
+
+.isOpen .folderSheet,
+.folderWrapper:hover .folderSheet {
+  transform: translateY(0%);
+}
+
+.isOpen .folderPocket,
+.folderWrapper:hover .folderPocket {
+  transform: translateY(58%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .folderSheet,
+  .folderPocket {
+    transition: none;
+  }
+}
