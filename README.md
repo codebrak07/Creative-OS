@@ -4,7 +4,7 @@
 [![npm](https://img.shields.io/npm/dt/@creative-os/core.svg)](https://www.npmjs.com/package/@creative-os/core)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://www.npmjs.com/package/@creative-os/core)
 
-> **Published on npm:** [`@creative-os/core`](https://www.npmjs.com/package/@creative-os/core?activeTab=versions) (v3.2.1)  
+> **Published on npm:** [`@creative-os/core`](https://www.npmjs.com/package/@creative-os/core?activeTab=versions) (v3.2.2)  
 > High-discipline, metadata-driven design and engineering framework, tokens, components, patterns, and MCP server.
 
 ```bash
@@ -57,6 +57,8 @@ bun add @creative-os/core
 | `@creative-os/core/components/*` | Lightweight, accessible, zero-bloat UI components |
 | `@creative-os/core/patterns` | Production animation and interaction blueprints |
 | `@creative-os/core/benchmarks` | Empirical studio profiles and benchmark decision matrix |
+| `@creative-os/core/registry` | Full module registry (`registry/index.json`, 40 entries) |
+| `@creative-os/core/registry/component-sources` | 67 verified external component/inspiration sources & 35 routing needs |
 | `@creative-os/core/mcp` | Integrated Model Context Protocol (MCP) server |
 
 ### Using Tokens in Projects
@@ -68,6 +70,34 @@ import { tokens } from '@creative-os/core';
 
 console.log(tokens.colors.obsidian); // Access design token constants
 ```
+
+## What's New in 3.2 — UI/UX Skills Pack & Component Source Registry
+
+Version `3.2` adds an evidence-backed UI/UX skills pack, a verified component source registry, and a bounded critique protocol—registered as **on-demand** in `00_CREATIVE_OS_INDEX.md` so agents load only what the task needs.
+
+### 1. Award-Winning Websites Skill (`libraries/uiux-skills/`)
+* **Entry point:** `libraries/uiux-skills/SKILL.md` (+ `skill.yaml`)
+* **60 reference documents** inside `libraries/uiux-skills/references/`:
+  * **Awwwards SOTD archive:** 100 verified SOTD sites (Sep–Dec 2026), winner deep-dives, patterns, and failure modes.
+  * **Measured motion recipes:** GSAP + ScrollTrigger recipes for load sequences, typography, pointer effects, scroll storytelling, overlays, and surface transitions.
+  * **30 topic playbooks:** Sector-specific concept devices, section orders, motion recipes, and failure modes (SaaS, brand/commerce, culture, product/tech, place/local, trust/care).
+  * **Components, copy & depth:** Detailed component specs, copy/conversion frameworks, texture/depth/3D guides, QA rubric, and worked examples.
+  * **Creator syntheses:** 13 full creator analyses and UX legends principles (Norman, Zhuo, Wroblewski, van Schneider, Stanley).
+
+### 2. Component Source Registry (`registry/component-sources.json`)
+* **67 verified sources** (30 free, 36 partial, 1 paid) with explicit license bright lines, copyable-code flags, install methods, and take/avoid rules.
+* **35 need-based routing rules** (max 2 ordered sources per need) so agents select proven libraries instead of inventing or bundling paid/proprietary source.
+* Exported directly via `@creative-os/core/registry/component-sources`.
+
+### 3. Bounded Website Critique (`review/bounded-website-critique/`)
+* **Capped 3-round critique protocol** (`SKILL.md` + `skill.yaml`): splits evaluation across independent per-feature critics (header/loader, hero, landing middle, conversion, footer, motion/depth, mobile/a11y/perf).
+* Prevents self-score inflation by reporting an honest evidence-capped score and remaining weaknesses at the cap; extra rounds require explicit user approval.
+
+### 4. Preserved Identity & Conflict Rules
+* **Obsidian-first + `<5%` accent** remains the default (`design/10_COLOR_SYSTEM.md`); 60-30-10 is opt-in only for light/brand-site briefs.
+* **`tokens/35_DESIGN_TOKENS.json`** is untouched; tight `0.88–0.94` display leading is documented only as an optional display-hero override.
+* **Existing `components/`** stays the default; `component-sources.json` lives in `registry/`.
+* **Raw evidence archive** (`sources/import-2026-12-27/`, including 24 HTTP-429 incomplete creator stubs) stays local-only via `.gitignore` and is excluded from the npm tarball.
 
 ## Core Philosophy
 
