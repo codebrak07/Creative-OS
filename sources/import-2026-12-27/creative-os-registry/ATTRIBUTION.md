@@ -1,0 +1,71 @@
+# Attribution and licences
+
+Creative OS is open source. Component patterns and code adapted from the sources below are used under each source's licence, with full credit to the original authors. Sources marked inspiration-only contributed ideas and references, not copied code. Paid or restricted sources are never bundled; they are listed for reference and end-product use under their own terms only.
+
+- **21st.dev** (https://21st.dev) — licence: Per-author licences vary; free: partial; category: motion-react
+- **Aceternity UI** (https://ui.aceternity.com) — licence: Own licence, not MIT; no resale/redistribution as library; free: partial; category: motion-react
+- **Animata** (https://animata.design) — licence: MIT; free: true; category: motion-react
+- **Animate UI** (https://animate-ui.com) — licence: Licence not verified 2026-12-25 - confirm before reliance; free: partial; category: motion-react
+- **Animista** (https://animista.net) — licence: FreeBSD for generated CSS; free: true; category: small-effects
+- **Annnimate** (https://annnimate.com) — licence: Proprietary; no resell/redistribute as library; free: partial; category: gsap-scroll
+- **Awwwards** (https://awwwards.com) — licence: Reference only - no rights to featured work; free: partial; category: inspiration-only
+- **BGJar** (https://bgjar.com) — licence: Free CC BY 4.0 attribution; paid removes; free: partial; category: small-effects
+- **Codrops** (https://tympanus.net/codrops) — licence: MIT demos unless stated; assets may differ; free: true; category: gsap-scroll
+- **Collect UI** (https://collectui.com) — licence: Reference only - no rights to featured work; free: true; category: inspiration-only
+- **CSS Scan** (https://getcssscan.com) — licence: Proprietary paid extension; free galleries; free: partial; category: small-effects
+- **CSSButtons.io** (https://cssbuttons.io) — licence: MIT via Uiverse (reported); free: true; category: small-effects
+- **CSShake** (https://github.com/elrumordelaluz/csshake) — licence: MIT; free: true; category: small-effects
+- **Cult UI** (https://cult-ui.com) — licence: Free set MIT; paid lines vary; free: partial; category: motion-react
+- **daisyUI** (https://daisyui.com) — licence: MIT; free: true; category: tailwind-sections
+- **Details.so** (https://details.so) — licence: Proprietary; Vault code paid; free: partial; category: inspiration-only
+- **Drei (pmndrs)** (https://pmndrs.github.io/drei) — licence: MIT; free: true; category: 3d-webgl
+- **Eldora UI** (https://eldoraui.site) — licence: MIT (repo listings), beta; free: true; category: motion-react
+- **Fancy Components** (https://fancycomponents.dev) — licence: MIT; free: true; category: motion-react
+- **Flowbite** (https://flowbite.com) — licence: Core MIT; Pro EULA; free: partial; category: tailwind-sections
+- **Glassmorphism.com** (https://glassmorphism.com) — licence: Licence unknown/unverified; free: partial; category: small-effects
+- **GSAP** (https://gsap.com) — licence: 100% free incl former Club plugins (2025); free: true; category: gsap-scroll
+- **GSAP Demo Hub** (https://demos.gsap.com/explore/) — licence: GSAP free; demo-code licence not stated; free: true; category: gsap-scroll
+- **Haikei** (https://haikei.app) — licence: Proprietary terms; outputs commercial, no credit; free: true; category: small-effects
+- **Hover.css** (https://ianlunn.github.io/Hover) — licence: MIT personal/open-source; commercial paid since v2.2.0; free: partial; category: small-effects
+- **Httpster** (https://httpster.net) — licence: Reference only - no rights to featured work; free: true; category: inspiration-only
+- **HyperUI** (https://hyperui.dev) — licence: MIT; free: true; category: tailwind-sections
+- **Iconify** (https://iconify.design) — licence: Framework MIT; each icon set own licence; free: true; category: icons
+- **Kokonut UI** (https://kokonutui.com) — licence: Free core MIT; Pro proprietary, no library-building; free: partial; category: motion-react
+- **Kometa UI Kit** (https://kitwind.io/products/kometa) — licence: MIT-like except sublicensing/selling; no derivative kits; free: true; category: tailwind-sections
+- **Land-book** (https://land-book.com) — licence: Reference only - no rights to featured work; free: partial; category: inspiration-only
+- **Lapa Ninja** (https://lapa.ninja) — licence: Reference only - no rights to featured work; free: partial; category: inspiration-only
+- **Lordicon** (https://lordicon.com) — licence: Free with credit; PRO no attribution proprietary; free: partial; category: icons
+- **LottieFiles** (https://lottiefiles.com) — licence: Per-animation; free Lottie Simple License reported; free: partial; category: animation-assets
+- **Lucide** (https://lucide.dev) — licence: ISC; Feather-derived MIT; free: true; category: icons
+- **Made for Award** (https://www.madeforaward.com) — licence: Proprietary; no resale/redistribution of source; free: partial; category: gsap-scroll
+- **Magic UI** (https://magicui.design) — licence: MIT free; Pro paid; free: partial; category: motion-react
+- **Mamba UI** (https://mambaui.com) — licence: MIT; free: true; category: tailwind-sections
+- **Maxibestof.one** (https://maxibestof.one/colors/palettes) — licence: No palette licence stated; Pro paid; free: partial; category: palettes
+- **Meraki UI** (https://merakiui.com) — licence: Components MIT; templates proprietary; free: partial; category: tailwind-sections
+- **Mobbin** (https://mobbin.com) — licence: Reference only - no rights to featured work; free: partial; category: inspiration-only
+- **Motion Examples** (https://motion.dev/examples) — licence: Motion MIT; Motion+ examples paid; free: partial; category: motion-react
+- **Motion Primitives** (https://motion-primitives.com) — licence: MIT; free: true; category: motion-react
+- **Neumorphism.io** (https://neumorphism.io) — licence: Source BSD-3; generated CSS licence unstated; free: true; category: small-effects
+- **One Page Love** (https://onepagelove.com) — licence: Reference only - no rights to featured work; free: partial; category: inspiration-only
+- **Osmo** (https://osmo.supply) — licence: Proprietary subscription; no repackage/redistribute; free: false; category: gsap-scroll
+- **Preline UI** (https://preline.co) — licence: Free MIT + Fair Use (no competing products); Pro proprietary; free: partial; category: tailwind-sections
+- **React Bits** (https://reactbits.dev) — licence: MIT + Commons Clause (free); Pro paid; free: partial; category: motion-react
+- **ReactDrops** (https://reactdrops.dev) — licence: ReactDrops Component License 1.0 - no redistribution; free: true; category: motion-react
+- **Recent.design (formerly Godly)** (https://recent.design) — licence: Reference only - no rights to featured work; free: true; category: inspiration-only
+- **Refero** (https://refero.design) — licence: Reference only - no rights to featured work; free: partial; category: inspiration-only
+- **shadcn/ui** (https://ui.shadcn.com) — licence: MIT; free: true; category: motion-react
+- **Shadertoy** (https://www.shadertoy.com) — licence: Per-shader; default CC BY-NC-SA 3.0 non-commercial; free: partial; category: 3d-webgl
+- **Siteinspire** (https://siteinspire.com) — licence: Reference only - no rights to featured work; free: true; category: inspiration-only
+- **Skiper UI** (https://skiper-ui.com) — licence: Freemium; free attribution, premium proprietary/murky; free: partial; category: motion-react
+- **Smooothy** (https://smooothy.federic.ooo) — licence: MIT (package metadata); free: true; category: motion-react
+- **SmoothUI** (https://smoothui.dev) — licence: MIT; free: true; category: motion-react
+- **Spline Community** (https://community.spline.design) — licence: Community scenes CC BY 4.0 attribution; code export Pro; free: partial; category: 3d-webgl
+- **Storyset** (https://storyset.com) — licence: Freepik: free with attribution; Premium removes; free: partial; category: illustrations
+- **SVGBackgrounds** (https://www.svgbackgrounds.com) — licence: Proprietary; free attribution, paid no attribution; free: partial; category: small-effects
+- **TailGrids** (https://tailgrids.com) — licence: Free core MIT/open-source reported; Pro commercial; free: partial; category: tailwind-sections
+- **Three.js Examples** (https://threejs.org/examples/) — licence: MIT code; assets may differ; free: true; category: 3d-webgl
+- **UI Layouts** (https://ui-layouts.com) — licence: Core MIT/free; Pro paid; free: partial; category: motion-react
+- **UIdeck** (https://uideck.com) — licence: Proprietary; free personal use reported; free: partial; category: tailwind-sections
+- **Uiverse** (https://uiverse.io) — licence: MIT elements; free: partial; category: css-html
+- **unDraw** (https://undraw.co) — licence: unDraw custom licence, no attribution; free: true; category: illustrations
+- **useLayouts** (https://uselayouts.com) — licence: MIT; free: true; category: motion-react

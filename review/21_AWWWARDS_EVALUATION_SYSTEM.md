@@ -163,3 +163,5 @@ TARGET: 8.5+ for SOTD submission (Maximum score without concept = 8.0)
 
 ### Fantasy Interactive
 - [INFERRED] Fantasy Interactive → Clean platform usability → Awwwards Evaluation System → Assess usability based on form inputs.
+
+> **See also:** [awwwards-latest-100.md](file:///Users/brak/Desktop/help ide/creative-os/libraries/uiux-skills/references/awwwards-latest-100.md) · [qa-rubric.md](file:///Users/brak/Desktop/help ide/creative-os/libraries/uiux-skills/references/qa-rubric.md).

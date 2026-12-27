@@ -18,6 +18,7 @@
     "./patterns": "./patterns/index.json",
     "./benchmarks": "./benchmarks/index.json",
     "./registry": "./registry/index.json",
+    "./registry/component-sources": "./registry/component-sources.json",
     "./mcp": "./creative-os-mcp/dist/index.js"
   },
   "scripts": {

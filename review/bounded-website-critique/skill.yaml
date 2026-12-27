@@ -1,0 +1,8 @@
+name: "bounded_website_critique"
+title: "Bounded Website Critique"
+description: "Run a website critique and improvement loop inside an agreed round cap and deadline with progress reports, reference and regression locks, visual verification before claiming or deploying, and an honest capped score, whenever a website build uses critic subagents or repeated review or visual fix rounds."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -114,3 +114,5 @@ body {
 
 ### Basic Agency
 - [DIRECT] Basic Agency: Beige background values: Color System: Define background color targets using warm off-white parameters.
+
+> **Opt-in note:** Obsidian-first + `<5%` accent remains default. For light/brand-site briefs, see optional 60-30-10 proportion guidance in [ayzz-colour-type.md](file:///Users/brak/Desktop/help ide/creative-os/sources/import-2026-12-27/skills/award_winning_websites/references/ayzz-colour-type.md).

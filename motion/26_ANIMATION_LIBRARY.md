@@ -954,3 +954,5 @@ On low-tier devices or when WebGL contexts are limited, reduce FBM iterations fr
 
 ### Dogstudio
 - [DIRECT] Dogstudio: .fx-letter sequential letters: Animation Library: Wrap typography words in sequence classes.
+
+> **See also:** [motion-recipes.md](file:///Users/brak/Desktop/help ide/creative-os/libraries/uiux-skills/references/motion-recipes.md) (load/type/pointer, scroll, overlays, transitions).

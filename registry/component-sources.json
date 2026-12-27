@@ -1,0 +1,1938 @@
+{
+  "name": "Creative OS component source registry",
+  "version": "1.0.0",
+  "verified_date": "2026-12-25",
+  "rule": "Copyable-code sources only in component routing; inspiration-only sources are reference, never assets. Max 2 sources per need. Never bundle paid/Commons-Clause/proprietary source into Creative OS; re-implement patterns originally or use in end products under each licence.",
+  "sources": [
+    {
+      "id": "shadcn-ui",
+      "name": "shadcn/ui",
+      "url": "https://ui.shadcn.com",
+      "category": "motion-react",
+      "free": "true",
+      "licence": "MIT",
+      "copyable_code": true,
+      "tech": [
+        "React",
+        "TypeScript",
+        "Tailwind",
+        "Radix/Base UI"
+      ],
+      "best_for": [
+        "base primitives",
+        "registry model"
+      ],
+      "take": [
+        "base layer",
+        "@creative-os registry distribution model"
+      ],
+      "avoid": [
+        "unstyled generic look"
+      ],
+      "install_method": "shadcn CLI / copy-paste",
+      "verified_date": "2026-12-25",
+      "notes": "65 registry:ui items checked 2026-12-25"
+    },
+    {
+      "id": "reactbits",
+      "name": "React Bits",
+      "url": "https://reactbits.dev",
+      "category": "motion-react",
+      "free": "partial",
+      "licence": "MIT + Commons Clause (free); Pro paid",
+      "copyable_code": true,
+      "tech": [
+        "React",
+        "TS/JS",
+        "CSS/Tailwind"
+      ],
+      "best_for": [
+        "hero text",
+        "backgrounds",
+        "cursors"
+      ],
+      "take": [
+        "hero/text moments, re-tokenised"
+      ],
+      "avoid": [
+        "bundling beyond Commons Clause",
+        "WebGL weight",
+        "generic look"
+      ],
+      "install_method": "copy-paste / shadcn @react-bits",
+      "verified_date": "2026-12-25",
+      "notes": "220+ claimed, not 238"
+    },
+    {
+      "id": "details-so",
+      "name": "Details.so",
+      "url": "https://details.so",
+      "category": "inspiration-only",
+      "free": "partial",
+      "licence": "Proprietary; Vault code paid",
+      "copyable_code": false,
+      "tech": [
+        "web app",
+        "MCP"
+      ],
+      "best_for": [
+        "exact premium detail",
+        "footer/transition reference"
+      ],
+      "take": [
+        "detail taxonomy",
+        "reference search"
+      ],
+      "avoid": [
+        "redistributing Vault code",
+        "details.mo is not real"
+      ],
+      "install_method": "web / MCP (paid)",
+      "verified_date": "2026-12-25",
+      "notes": "3,600+ examples secondary; details.mo does not resolve"
+    },
+    {
+      "id": "magic-ui",
+      "name": "Magic UI",
+      "url": "https://magicui.design",
+      "category": "motion-react",
+      "free": "partial",
+      "licence": "MIT free; Pro paid",
+      "copyable_code": true,
+      "tech": [
+        "React",
+        "TypeScript",
+        "Tailwind",
+        "Motion"
+      ],
+      "best_for": [
+        "landing sections",
+        "marquee",
+        "beams",
+        "tickers"
+      ],
+      "take": [
+        "landing parts bin"
+      ],
+      "avoid": [
+        "demo look",
+        "generic SaaS"
+      ],
+      "install_method": "shadcn @magicui",
+      "verified_date": "2026-12-25",
+      "notes": "150+ claim incl variants; ~80 distinct"
+    },
+    {
+      "id": "aceternity",
+      "name": "Aceternity UI",
+      "url": "https://ui.aceternity.com",
+      "category": "motion-react",
+      "free": "partial",
+      "licence": "Own licence, not MIT; no resale/redistribution as library",
+      "copyable_code": true,
+      "tech": [
+        "React/Next",
+        "Tailwind",
+        "Motion"
+      ],
+      "best_for": [
+        "dramatic hero",
+        "spotlight",
+        "3D card"
+      ],
+      "take": [
+        "one big hero moment in end products"
+      ],
+      "avoid": [
+        "bundling into Creative OS",
+        "heavy effects"
+      ],
+      "install_method": "copy-paste / shadcn CLI",
+      "verified_date": "2026-12-25",
+      "notes": "115+ free claimed"
+    },
+    {
+      "id": "21st-dev",
+      "name": "21st.dev",
+      "url": "https://21st.dev",
+      "category": "motion-react",
+      "free": "partial",
+      "licence": "Per-author licences vary",
+      "copyable_code": true,
+      "tech": [
+        "React",
+        "TypeScript",
+        "Tailwind",
+        "shadcn registry"
+      ],
+      "best_for": [
+        "fast options",
+        "compare versions"
+      ],
+      "take": [
+        "breadth search via MCP"
+      ],
+      "avoid": [
+        "bulk import",
+        "unreviewed licence/a11y"
+      ],
+      "install_method": "copy/install per component / MCP",
+      "verified_date": "2026-12-25",
+      "notes": "12,000+ site claim"
+    },
+    {
+      "id": "motion-primitives",
+      "name": "Motion Primitives",
+      "url": "https://motion-primitives.com",
+      "category": "motion-react",
+      "free": "true",
+      "licence": "MIT",
+      "copyable_code": true,
+      "tech": [
+        "React",
+        "Tailwind",
+        "Motion"
+      ],
+      "best_for": [
+        "app micro-motion",
+        "morphing dialog",
+        "dock"
+      ],
+      "take": [
+        "refined micro-interactions"
+      ],
+      "avoid": [
+        "beta status"
+      ],
+      "install_method": "copy-paste / shadcn registry",
+      "verified_date": "2026-12-25",
+      "notes": "30+ / 33 counted"
+    },
+    {
+      "id": "animate-ui",
+      "name": "Animate UI",
+      "url": "https://animate-ui.com",
+      "category": "motion-react",
+      "free": "partial",
+      "licence": "Licence not verified 2026-12-25 - confirm before reliance",
+      "copyable_code": true,
+      "tech": [
+        "React/Vue",
+        "Motion",
+        "Radix/Base/Aria"
+      ],
+      "best_for": [
+        "animated app primitives",
+        "tabs",
+        "dialogs"
+      ],
+      "take": [
+        "animate existing shadcn app"
+      ],
+      "avoid": [
+        "adopting before licence check"
+      ],
+      "install_method": "npm @animate-ui/react / CLI",
+      "verified_date": "2026-12-25",
+      "notes": "count unverified"
+    },
+    {
+      "id": "cult-ui",
+      "name": "Cult UI",
+      "url": "https://cult-ui.com",
+      "category": "motion-react",
+      "free": "partial",
+      "licence": "Free set MIT; paid lines vary",
+      "copyable_code": true,
+      "tech": [
+        "React",
+        "Tailwind",
+        "Motion"
+      ],
+      "best_for": [
+        "AI/agent UI",
+        "device mockups",
+        "cards"
+      ],
+      "take": [
+        "app pieces with personality"
+      ],
+      "avoid": [
+        "paid/free boundary per item"
+      ],
+      "install_method": "shadcn @cult-ui",
+      "verified_date": "2026-12-25",
+      "notes": "154 site claim"
+    },
+    {
+      "id": "kokonut-ui",
+      "name": "Kokonut UI",
+      "url": "https://kokonutui.com",
+      "category": "motion-react",
+      "free": "partial",
+      "licence": "Free core MIT; Pro proprietary, no library-building",
+      "copyable_code": true,
+      "tech": [
+        "React",
+        "TypeScript",
+        "Tailwind v4",
+        "Motion"
+      ],
+      "best_for": [
+        "AI chat",
+        "agent UI",
+        "prompt inputs"
+      ],
+      "take": [
+        "free-core AI components"
+      ],
+      "avoid": [
+        "any Pro code in Creative OS"
+      ],
+      "install_method": "shadcn @kokonutui",
+      "verified_date": "2026-12-25",
+      "notes": "143 registry components"
+    },
+    {
+      "id": "skiper-ui",
+      "name": "Skiper UI",
+      "url": "https://skiper-ui.com",
+      "category": "motion-react",
+      "free": "partial",
+      "licence": "Freemium; free attribution, premium proprietary/murky",
+      "copyable_code": true,
+      "tech": [
+        "React/Next",
+        "Tailwind",
+        "Motion",
+        "GSAP"
+      ],
+      "best_for": [
+        "unusual portfolio interactions"
+      ],
+      "take": [
+        "inspiration, occasional free piece with attribution"
+      ],
+      "avoid": [
+        "premium redistribution",
+        "missing deps"
+      ],
+      "install_method": "shadcn @skiper-ui",
+      "verified_date": "2026-12-25",
+      "notes": "37 free / 106 total"
+    },
+    {
+      "id": "fancy-components",
+      "name": "Fancy Components",
+      "url": "https://fancycomponents.dev",
+      "category": "motion-react",
+      "free": "true",
+      "licence": "MIT",
+      "copyable_code": true,
+      "tech": [
+        "React",
+        "TypeScript",
+        "Tailwind",
+        "Motion"
+      ],
+      "best_for": [
+        "playful micro-interactions",
+        "text effects"
+      ],
+      "take": [
+        "spice-rack effects, restyled"
+      ],
+      "avoid": [
+        "verbatim borrowed look"
+      ],
+      "install_method": "shadcn @fancy / copy",
+      "verified_date": "2026-12-25",
+      "notes": "~45 core components"
+    },
+    {
+      "id": "ui-layouts",
+      "name": "UI Layouts",
+      "url": "https://ui-layouts.com",
+      "category": "motion-react",
+      "free": "partial",
+      "licence": "Core MIT/free; Pro paid",
+      "copyable_code": true,
+      "tech": [
+        "React/Next",
+        "Tailwind",
+        "Motion",
+        "GSAP"
+      ],
+      "best_for": [
+        "layouts",
+        "blocks",
+        "effects"
+      ],
+      "take": [
+        "specific layout search"
+      ],
+      "avoid": [
+        "uneven quality",
+        "Pro boundary"
+      ],
+      "install_method": "copy-paste / shadcn CLI",
+      "verified_date": "2026-12-25",
+      "notes": "registry 338 items incl variants"
+    },
+    {
+      "id": "smoothui",
+      "name": "SmoothUI",
+      "url": "https://smoothui.dev",
+      "category": "motion-react",
+      "free": "true",
+      "licence": "MIT",
+      "copyable_code": true,
+      "tech": [
+        "React 19",
+        "TypeScript",
+        "Tailwind v4",
+        "Motion",
+        "GSAP"
+      ],
+      "best_for": [
+        "broad free motion layer",
+        "blocks",
+        "templates"
+      ],
+      "take": [
+        "default free motion layer"
+      ],
+      "avoid": [
+        "reduced-motion uneven per piece"
+      ],
+      "install_method": "shadcn @smoothui",
+      "verified_date": "2026-12-25",
+      "notes": "count unverified (181-476 by method)"
+    },
+    {
+      "id": "animata",
+      "name": "Animata",
+      "url": "https://animata.design",
+      "category": "motion-react",
+      "free": "true",
+      "licence": "MIT",
+      "copyable_code": true,
+      "tech": [
+        "React",
+        "Tailwind v4",
+        "TypeScript"
+      ],
+      "best_for": [
+        "product UI polish",
+        "widgets",
+        "scroll"
+      ],
+      "take": [
+        "accessible animated product pieces"
+      ],
+      "avoid": [
+        "URL installs clunky"
+      ],
+      "install_method": "shadcn registry URL / copy",
+      "verified_date": "2026-12-25",
+      "notes": "167 per own index, marketed 169+"
+    },
+    {
+      "id": "eldora-ui",
+      "name": "Eldora UI",
+      "url": "https://eldoraui.site",
+      "category": "motion-react",
+      "free": "true",
+      "licence": "MIT (repo listings), beta",
+      "copyable_code": true,
+      "tech": [
+        "React",
+        "TypeScript",
+        "Tailwind",
+        "Motion"
+      ],
+      "best_for": [
+        "landing pieces",
+        "mockups"
+      ],
+      "take": [
+        "landing parts bin"
+      ],
+      "avoid": [
+        "150+ claim; 55 installable"
+      ],
+      "install_method": "shadcn @eldoraui / copy",
+      "verified_date": "2026-12-25",
+      "notes": "55 ui+blocks in registry"
+    },
+    {
+      "id": "uselayouts",
+      "name": "useLayouts",
+      "url": "https://uselayouts.com",
+      "category": "motion-react",
+      "free": "true",
+      "licence": "MIT",
+      "copyable_code": true,
+      "tech": [
+        "React",
+        "Tailwind",
+        "Motion"
+      ],
+      "best_for": [
+        "tabs",
+        "stacks",
+        "nav",
+        "drag reveal"
+      ],
+      "take": [
+        "small animated interactions"
+      ],
+      "avoid": [
+        "presentational only, add a11y"
+      ],
+      "install_method": "shadcn @uselayouts / copy .tsx",
+      "verified_date": "2026-12-25",
+      "notes": "64-82 components"
+    },
+    {
+      "id": "awwwards",
+      "name": "Awwwards",
+      "url": "https://awwwards.com",
+      "category": "inspiration-only",
+      "free": "partial",
+      "licence": "Reference only - no rights to featured work",
+      "copyable_code": false,
+      "tech": [
+        "web gallery"
+      ],
+      "best_for": [
+        "award ceiling",
+        "jury criteria"
+      ],
+      "take": [
+        "patterns and taste, adapted"
+      ],
+      "avoid": [
+        "copying featured design/assets"
+      ],
+      "install_method": "browse",
+      "verified_date": "2026-12-25",
+      "notes": "no code; submission paid"
+    },
+    {
+      "id": "recent-design",
+      "name": "Recent.design (formerly Godly)",
+      "url": "https://recent.design",
+      "category": "inspiration-only",
+      "free": "true",
+      "licence": "Reference only - no rights to featured work",
+      "copyable_code": false,
+      "tech": [
+        "web gallery"
+      ],
+      "best_for": [
+        "fresh motion taste"
+      ],
+      "take": [
+        "patterns and taste, adapted"
+      ],
+      "avoid": [
+        "copying featured design/assets"
+      ],
+      "install_method": "browse",
+      "verified_date": "2026-12-25",
+      "notes": "no code"
+    },
+    {
+      "id": "siteinspire",
+      "name": "Siteinspire",
+      "url": "https://siteinspire.com",
+      "category": "inspiration-only",
+      "free": "true",
+      "licence": "Reference only - no rights to featured work",
+      "copyable_code": false,
+      "tech": [
+        "web gallery"
+      ],
+      "best_for": [
+        "filtered comparable references"
+      ],
+      "take": [
+        "patterns and taste, adapted"
+      ],
+      "avoid": [
+        "copying featured design/assets"
+      ],
+      "install_method": "browse",
+      "verified_date": "2026-12-25",
+      "notes": "screenshots only"
+    },
+    {
+      "id": "mobbin",
+      "name": "Mobbin",
+      "url": "https://mobbin.com",
+      "category": "inspiration-only",
+      "free": "partial",
+      "licence": "Reference only - no rights to featured work",
+      "copyable_code": false,
+      "tech": [
+        "web gallery"
+      ],
+      "best_for": [
+        "real app flows",
+        "onboarding/paywall patterns"
+      ],
+      "take": [
+        "patterns and taste, adapted"
+      ],
+      "avoid": [
+        "copying featured design/assets"
+      ],
+      "install_method": "browse",
+      "verified_date": "2026-12-25",
+      "notes": "600k screens claim; Pro paid; reference not asset"
+    },
+    {
+      "id": "refero",
+      "name": "Refero",
+      "url": "https://refero.design",
+      "category": "inspiration-only",
+      "free": "partial",
+      "licence": "Reference only - no rights to featured work",
+      "copyable_code": false,
+      "tech": [
+        "web gallery"
+      ],
+      "best_for": [
+        "web product screens",
+        "agent styles"
+      ],
+      "take": [
+        "patterns and taste, adapted"
+      ],
+      "avoid": [
+        "copying featured design/assets"
+      ],
+      "install_method": "browse",
+      "verified_date": "2026-12-25",
+      "notes": "145k screens claim; mostly paid"
+    },
+    {
+      "id": "land-book",
+      "name": "Land-book",
+      "url": "https://land-book.com",
+      "category": "inspiration-only",
+      "free": "partial",
+      "licence": "Reference only - no rights to featured work",
+      "copyable_code": false,
+      "tech": [
+        "web gallery"
+      ],
+      "best_for": [
+        "landing structure"
+      ],
+      "take": [
+        "patterns and taste, adapted"
+      ],
+      "avoid": [
+        "copying featured design/assets"
+      ],
+      "install_method": "browse",
+      "verified_date": "2026-12-25",
+      "notes": "Pro for filters"
+    },
+    {
+      "id": "lapa-ninja",
+      "name": "Lapa Ninja",
+      "url": "https://lapa.ninja",
+      "category": "inspiration-only",
+      "free": "partial",
+      "licence": "Reference only - no rights to featured work",
+      "copyable_code": false,
+      "tech": [
+        "web gallery"
+      ],
+      "best_for": [
+        "landing volume research"
+      ],
+      "take": [
+        "patterns and taste, adapted"
+      ],
+      "avoid": [
+        "copying featured design/assets"
+      ],
+      "install_method": "browse",
+      "verified_date": "2026-12-25",
+      "notes": "7,300+ claim"
+    },
+    {
+      "id": "onepage-love",
+      "name": "One Page Love",
+      "url": "https://onepagelove.com",
+      "category": "inspiration-only",
+      "free": "partial",
+      "licence": "Reference only - no rights to featured work",
+      "copyable_code": false,
+      "tech": [
+        "web gallery"
+      ],
+      "best_for": [
+        "one-scroll narrative"
+      ],
+      "take": [
+        "patterns and taste, adapted"
+      ],
+      "avoid": [
+        "copying featured design/assets"
+      ],
+      "install_method": "browse",
+      "verified_date": "2026-12-25",
+      "notes": "templates paid"
+    },
+    {
+      "id": "httpster",
+      "name": "Httpster",
+      "url": "https://httpster.net",
+      "category": "inspiration-only",
+      "free": "true",
+      "licence": "Reference only - no rights to featured work",
+      "copyable_code": false,
+      "tech": [
+        "web gallery"
+      ],
+      "best_for": [
+        "typographic restraint"
+      ],
+      "take": [
+        "patterns and taste, adapted"
+      ],
+      "avoid": [
+        "copying featured design/assets"
+      ],
+      "install_method": "browse",
+      "verified_date": "2026-12-25",
+      "notes": "small gallery"
+    },
+    {
+      "id": "collect-ui",
+      "name": "Collect UI",
+      "url": "https://collectui.com",
+      "category": "inspiration-only",
+      "free": "true",
+      "licence": "Reference only - no rights to featured work",
+      "copyable_code": false,
+      "tech": [
+        "web gallery"
+      ],
+      "best_for": [
+        "component-type ideas"
+      ],
+      "take": [
+        "patterns and taste, adapted"
+      ],
+      "avoid": [
+        "copying featured design/assets"
+      ],
+      "install_method": "browse",
+      "verified_date": "2026-12-25",
+      "notes": "concept shots may not have shipped"
+    },
+    {
+      "id": "gsap",
+      "name": "GSAP",
+      "url": "https://gsap.com",
+      "category": "gsap-scroll",
+      "free": "true",
+      "licence": "100% free incl former Club plugins (2025)",
+      "copyable_code": true,
+      "tech": [
+        "JS",
+        "ScrollTrigger",
+        "SplitText"
+      ],
+      "best_for": [
+        "scroll choreography",
+        "timelines"
+      ],
+      "take": [
+        "default animation choreography engine"
+      ],
+      "avoid": [
+        "hand-rolled easing loops"
+      ],
+      "install_method": "npm gsap",
+      "verified_date": "2026-12-25",
+      "notes": ""
+    },
+    {
+      "id": "gsap-demos",
+      "name": "GSAP Demo Hub",
+      "url": "https://demos.gsap.com/explore/",
+      "category": "gsap-scroll",
+      "free": "true",
+      "licence": "GSAP free; demo-code licence not stated",
+      "copyable_code": true,
+      "tech": [
+        "GSAP"
+      ],
+      "best_for": [
+        "canonical patterns",
+        "magnetic buttons",
+        "card stacks"
+      ],
+      "take": [
+        "pattern reference"
+      ],
+      "avoid": [
+        "assuming every demo licence"
+      ],
+      "install_method": "browse / linked pens",
+      "verified_date": "2026-12-25",
+      "notes": "76 demos shown; gsap.com/demos redirects"
+    },
+    {
+      "id": "osmo",
+      "name": "Osmo",
+      "url": "https://osmo.supply",
+      "category": "gsap-scroll",
+      "free": "false",
+      "licence": "Proprietary subscription; no repackage/redistribute",
+      "copyable_code": true,
+      "tech": [
+        "Webflow",
+        "HTML/CSS/JS",
+        "GSAP",
+        "Barba"
+      ],
+      "best_for": [
+        "award interactions",
+        "page transitions"
+      ],
+      "take": [
+        "technique study in end products"
+      ],
+      "avoid": [
+        "React drop-in expectation (none)",
+        "bundling source"
+      ],
+      "install_method": "members copy-paste",
+      "verified_date": "2026-12-25",
+      "notes": "Solo EUR20/mo annual; 20 free demo resources"
+    },
+    {
+      "id": "annnimate",
+      "name": "Annnimate",
+      "url": "https://annnimate.com",
+      "category": "gsap-scroll",
+      "free": "partial",
+      "licence": "Proprietary; no resell/redistribute as library",
+      "copyable_code": true,
+      "tech": [
+        "GSAP",
+        "React",
+        "Vue",
+        "HTML/CSS/JS"
+      ],
+      "best_for": [
+        "menus",
+        "transitions",
+        "scroll sections"
+      ],
+      "take": [
+        "structural award motion across frameworks"
+      ],
+      "avoid": [
+        "bundling source"
+      ],
+      "install_method": "copy-paste (paid/starter)",
+      "verified_date": "2026-12-25",
+      "notes": "187 components claimed"
+    },
+    {
+      "id": "madeforaward",
+      "name": "Made for Award",
+      "url": "https://www.madeforaward.com",
+      "category": "gsap-scroll",
+      "free": "partial",
+      "licence": "Proprietary; no resale/redistribution of source",
+      "copyable_code": true,
+      "tech": [
+        "React",
+        "TypeScript",
+        "Tailwind",
+        "GSAP",
+        "Three.js"
+      ],
+      "best_for": [
+        "award heroes",
+        "sliders",
+        "cursors",
+        "transitions"
+      ],
+      "take": [
+        "free components in end products"
+      ],
+      "avoid": [
+        "bundling source",
+        "template plan inconsistency"
+      ],
+      "install_method": "copy-paste after sign-in/purchase",
+      "verified_date": "2026-12-25",
+      "notes": "8 free components claimed"
+    },
+    {
+      "id": "codrops",
+      "name": "Codrops",
+      "url": "https://tympanus.net/codrops",
+      "category": "gsap-scroll",
+      "free": "true",
+      "licence": "MIT demos unless stated; assets may differ",
+      "copyable_code": true,
+      "tech": [
+        "HTML/CSS/JS",
+        "GSAP",
+        "Three.js",
+        "WebGL"
+      ],
+      "best_for": [
+        "learn award techniques",
+        "scroll/hover/text effects"
+      ],
+      "take": [
+        "technique, rebuilt originally"
+      ],
+      "avoid": [
+        "prototype-grade a11y/perf",
+        "per-demo asset licences"
+      ],
+      "install_method": "download demo source",
+      "verified_date": "2026-12-25",
+      "notes": "publication, not component library"
+    },
+    {
+      "id": "motion-examples",
+      "name": "Motion Examples",
+      "url": "https://motion.dev/examples",
+      "category": "motion-react",
+      "free": "partial",
+      "licence": "Motion MIT; Motion+ examples paid",
+      "copyable_code": true,
+      "tech": [
+        "React",
+        "JS",
+        "Vue",
+        "Motion"
+      ],
+      "best_for": [
+        "springs",
+        "gestures",
+        "layout",
+        "scroll"
+      ],
+      "take": [
+        "free examples + library API"
+      ],
+      "avoid": [
+        "assuming 450+ all free"
+      ],
+      "install_method": "copy free examples",
+      "verified_date": "2026-12-25",
+      "notes": "450+ examples, many Motion+"
+    },
+    {
+      "id": "reactdrops",
+      "name": "ReactDrops",
+      "url": "https://reactdrops.dev",
+      "category": "motion-react",
+      "free": "true",
+      "licence": "ReactDrops Component License 1.0 - no redistribution",
+      "copyable_code": true,
+      "tech": [
+        "React 19",
+        "TypeScript",
+        "WebGL2/Canvas"
+      ],
+      "best_for": [
+        "liquid glass",
+        "physics",
+        "galleries"
+      ],
+      "take": [
+        "effects in end products"
+      ],
+      "avoid": [
+        "labelling MIT",
+        "bundling source"
+      ],
+      "install_method": "copy / shadcn registry",
+      "verified_date": "2026-12-25",
+      "notes": "free, not open source"
+    },
+    {
+      "id": "smooothy",
+      "name": "Smooothy",
+      "url": "https://smooothy.federic.ooo",
+      "category": "motion-react",
+      "free": "true",
+      "licence": "MIT (package metadata)",
+      "copyable_code": true,
+      "tech": [
+        "JS/TS slider"
+      ],
+      "best_for": [
+        "buttery draggable sliders/carousels"
+      ],
+      "take": [
+        "slider engine under WebGL scenes"
+      ],
+      "avoid": [
+        "confusing with smooth-scroll (Lenis)"
+      ],
+      "install_method": "pnpm i smooothy / CDN",
+      "verified_date": "2026-12-25",
+      "notes": "single library"
+    },
+    {
+      "id": "threejs-examples",
+      "name": "Three.js Examples",
+      "url": "https://threejs.org/examples/",
+      "category": "3d-webgl",
+      "free": "true",
+      "licence": "MIT code; assets may differ",
+      "copyable_code": true,
+      "tech": [
+        "Three.js",
+        "WebGL/WebGPU"
+      ],
+      "best_for": [
+        "3D scenes",
+        "particles",
+        "post-processing"
+      ],
+      "take": [
+        "reference implementations"
+      ],
+      "avoid": [
+        "shipping example assets unchecked"
+      ],
+      "install_method": "copy source from repo",
+      "verified_date": "2026-12-25",
+      "notes": ""
+    },
+    {
+      "id": "drei",
+      "name": "Drei (pmndrs)",
+      "url": "https://pmndrs.github.io/drei",
+      "category": "3d-webgl",
+      "free": "true",
+      "licence": "MIT",
+      "copyable_code": true,
+      "tech": [
+        "React Three Fiber",
+        "Three.js",
+        "TypeScript"
+      ],
+      "best_for": [
+        "Float",
+        "Html",
+        "controls",
+        "materials"
+      ],
+      "take": [
+        "ready R3F helpers"
+      ],
+      "avoid": [
+        "calling it examples gallery"
+      ],
+      "install_method": "npm @react-three/drei",
+      "verified_date": "2026-12-25",
+      "notes": "helper library"
+    },
+    {
+      "id": "shadertoy",
+      "name": "Shadertoy",
+      "url": "https://www.shadertoy.com",
+      "category": "3d-webgl",
+      "free": "partial",
+      "licence": "Per-shader; default CC BY-NC-SA 3.0 non-commercial",
+      "copyable_code": true,
+      "tech": [
+        "GLSL",
+        "WebGL"
+      ],
+      "best_for": [
+        "shader backgrounds",
+        "raymarching study"
+      ],
+      "take": [
+        "only MIT/CC0/permissive shaders commercially"
+      ],
+      "avoid": [
+        "copying default-licence shaders commercially"
+      ],
+      "install_method": "copy GLSL per licence",
+      "verified_date": "2026-12-25",
+      "notes": "official terms not retrieved; default corroborated"
+    },
+    {
+      "id": "spline-community",
+      "name": "Spline Community",
+      "url": "https://community.spline.design",
+      "category": "3d-webgl",
+      "free": "partial",
+      "licence": "Community scenes CC BY 4.0 attribution; code export Pro",
+      "copyable_code": false,
+      "tech": [
+        "Spline",
+        "WebGL",
+        "React runtime"
+      ],
+      "best_for": [
+        "no-code 3D scenes",
+        "hero objects"
+      ],
+      "take": [
+        "remix + embed with credit"
+      ],
+      "avoid": [
+        "direct code copy",
+        "free watermark"
+      ],
+      "install_method": "remix in editor, embed/React URL",
+      "verified_date": "2026-12-25",
+      "notes": "no copyable code from community page"
+    },
+    {
+      "id": "uiverse",
+      "name": "Uiverse",
+      "url": "https://uiverse.io",
+      "category": "css-html",
+      "free": "partial",
+      "licence": "MIT elements",
+      "copyable_code": true,
+      "tech": [
+        "HTML/CSS",
+        "Tailwind"
+      ],
+      "best_for": [
+        "buttons",
+        "loaders",
+        "toggles",
+        "cards"
+      ],
+      "take": [
+        "micro-interaction snippets"
+      ],
+      "avoid": [
+        "7,000+ count unverified; repo says 3,000+"
+      ],
+      "install_method": "copy HTML/CSS/Tailwind",
+      "verified_date": "2026-12-25",
+      "notes": "paid AI systems reported"
+    },
+    {
+      "id": "hyperui",
+      "name": "HyperUI",
+      "url": "https://hyperui.dev",
+      "category": "tailwind-sections",
+      "free": "true",
+      "licence": "MIT",
+      "copyable_code": true,
+      "tech": [
+        "HTML",
+        "Tailwind v4"
+      ],
+      "best_for": [
+        "marketing/app/ecommerce sections"
+      ],
+      "take": [
+        "free Tailwind sections"
+      ],
+      "avoid": [
+        "no React versions",
+        "Tailwind v3 unsupported"
+      ],
+      "install_method": "copy-paste",
+      "verified_date": "2026-12-25",
+      "notes": "280+ components"
+    },
+    {
+      "id": "flowbite",
+      "name": "Flowbite",
+      "url": "https://flowbite.com",
+      "category": "tailwind-sections",
+      "free": "partial",
+      "licence": "Core MIT; Pro EULA",
+      "copyable_code": true,
+      "tech": [
+        "Tailwind",
+        "JS",
+        "React/Vue/Svelte/Angular"
+      ],
+      "best_for": [
+        "app UI",
+        "modals",
+        "tables",
+        "dropdowns"
+      ],
+      "take": [
+        "core components"
+      ],
+      "avoid": [
+        "labelling whole library MIT"
+      ],
+      "install_method": "copy / npm",
+      "verified_date": "2026-12-25",
+      "notes": "Pro paid"
+    },
+    {
+      "id": "daisyui",
+      "name": "daisyUI",
+      "url": "https://daisyui.com",
+      "category": "tailwind-sections",
+      "free": "true",
+      "licence": "MIT",
+      "copyable_code": true,
+      "tech": [
+        "Tailwind plugin"
+      ],
+      "best_for": [
+        "semantic themed components"
+      ],
+      "take": [
+        "fast themed UI"
+      ],
+      "avoid": [
+        "copy-paste-only expectation"
+      ],
+      "install_method": "npm plugin + classes",
+      "verified_date": "2026-12-25",
+      "notes": "68 components/35 themes reported"
+    },
+    {
+      "id": "preline",
+      "name": "Preline UI",
+      "url": "https://preline.co",
+      "category": "tailwind-sections",
+      "free": "partial",
+      "licence": "Free MIT + Fair Use (no competing products); Pro proprietary",
+      "copyable_code": true,
+      "tech": [
+        "HTML",
+        "Tailwind",
+        "vanilla JS"
+      ],
+      "best_for": [
+        "large app/marketing catalogue"
+      ],
+      "take": [
+        "free components in end products"
+      ],
+      "avoid": [
+        "building competing library from it"
+      ],
+      "install_method": "copy-paste",
+      "verified_date": "2026-12-25",
+      "notes": "640+ free, 780+ Pro blocks"
+    },
+    {
+      "id": "mambaui",
+      "name": "Mamba UI",
+      "url": "https://mambaui.com",
+      "category": "tailwind-sections",
+      "free": "true",
+      "licence": "MIT",
+      "copyable_code": true,
+      "tech": [
+        "HTML",
+        "Tailwind"
+      ],
+      "best_for": [
+        "landing blocks"
+      ],
+      "take": [
+        "landing sections"
+      ],
+      "avoid": [
+        "older Tailwind code"
+      ],
+      "install_method": "copy-paste",
+      "verified_date": "2026-12-25",
+      "notes": "80+ blocks official"
+    },
+    {
+      "id": "merakiui",
+      "name": "Meraki UI",
+      "url": "https://merakiui.com",
+      "category": "tailwind-sections",
+      "free": "partial",
+      "licence": "Components MIT; templates proprietary",
+      "copyable_code": true,
+      "tech": [
+        "HTML",
+        "Tailwind v4",
+        "RTL",
+        "dark mode"
+      ],
+      "best_for": [
+        "RTL + dark sections"
+      ],
+      "take": [
+        "RTL/dark patterns"
+      ],
+      "avoid": [
+        "template licence"
+      ],
+      "install_method": "copy-paste",
+      "verified_date": "2026-12-25",
+      "notes": ""
+    },
+    {
+      "id": "kometaui",
+      "name": "Kometa UI Kit",
+      "url": "https://kitwind.io/products/kometa",
+      "category": "tailwind-sections",
+      "free": "true",
+      "licence": "MIT-like except sublicensing/selling; no derivative kits",
+      "copyable_code": true,
+      "tech": [
+        "HTML/Vue/React",
+        "Tailwind 1.4"
+      ],
+      "best_for": [
+        "startup marketing sections"
+      ],
+      "take": [
+        "section patterns"
+      ],
+      "avoid": [
+        "plain-MIT claim",
+        "ancient Tailwind"
+      ],
+      "install_method": "copy-paste",
+      "verified_date": "2026-12-25",
+      "notes": "130+ sections; kometaui.com did not resolve"
+    },
+    {
+      "id": "tailgrids",
+      "name": "TailGrids",
+      "url": "https://tailgrids.com",
+      "category": "tailwind-sections",
+      "free": "partial",
+      "licence": "Free core MIT/open-source reported; Pro commercial",
+      "copyable_code": true,
+      "tech": [
+        "React/Vue",
+        "Tailwind",
+        "Figma"
+      ],
+      "best_for": [
+        "SaaS/dashboard blocks"
+      ],
+      "take": [
+        "free blocks"
+      ],
+      "avoid": [
+        "Pro bundling"
+      ],
+      "install_method": "copy / CLI",
+      "verified_date": "2026-12-25",
+      "notes": "600+ free+pro, 100+ free"
+    },
+    {
+      "id": "uideck",
+      "name": "UIdeck",
+      "url": "https://uideck.com",
+      "category": "tailwind-sections",
+      "free": "partial",
+      "licence": "Proprietary; free personal use reported",
+      "copyable_code": false,
+      "tech": [
+        "HTML",
+        "Bootstrap",
+        "Tailwind",
+        "React/Next"
+      ],
+      "best_for": [
+        "landing templates"
+      ],
+      "take": [
+        "template reference/purchase"
+      ],
+      "avoid": [
+        "free=commercial assumption"
+      ],
+      "install_method": "download templates",
+      "verified_date": "2026-12-25",
+      "notes": "not copy-paste components"
+    },
+    {
+      "id": "css-scan",
+      "name": "CSS Scan",
+      "url": "https://getcssscan.com",
+      "category": "small-effects",
+      "free": "partial",
+      "licence": "Proprietary paid extension; free galleries",
+      "copyable_code": true,
+      "tech": [
+        "browser extension"
+      ],
+      "best_for": [
+        "inspect/copy live CSS",
+        "shadows",
+        "buttons"
+      ],
+      "take": [
+        "shadow/button examples"
+      ],
+      "avoid": [
+        "calling it component library"
+      ],
+      "install_method": "hover/click copy",
+      "verified_date": "2026-12-25",
+      "notes": "92 buttons, 85 shadows"
+    },
+    {
+      "id": "cssbuttons",
+      "name": "CSSButtons.io",
+      "url": "https://cssbuttons.io",
+      "category": "small-effects",
+      "free": "true",
+      "licence": "MIT via Uiverse (reported)",
+      "copyable_code": true,
+      "tech": [
+        "HTML/CSS"
+      ],
+      "best_for": [
+        "buttons"
+      ],
+      "take": [
+        "button snippets via Uiverse"
+      ],
+      "avoid": [
+        "listing separately from Uiverse"
+      ],
+      "install_method": "copy-paste",
+      "verified_date": "2026-12-25",
+      "notes": "appears merged into Uiverse"
+    },
+    {
+      "id": "neumorphism",
+      "name": "Neumorphism.io",
+      "url": "https://neumorphism.io",
+      "category": "small-effects",
+      "free": "true",
+      "licence": "Source BSD-3; generated CSS licence unstated",
+      "copyable_code": true,
+      "tech": [
+        "CSS generator"
+      ],
+      "best_for": [
+        "soft-UI shadows"
+      ],
+      "take": [
+        "generated shadow CSS"
+      ],
+      "avoid": [
+        "claiming generated licence"
+      ],
+      "install_method": "copy generated CSS",
+      "verified_date": "2026-12-25",
+      "notes": ""
+    },
+    {
+      "id": "glassmorphism",
+      "name": "Glassmorphism.com",
+      "url": "https://glassmorphism.com",
+      "category": "small-effects",
+      "free": "partial",
+      "licence": "Licence unknown/unverified",
+      "copyable_code": true,
+      "tech": [
+        "CSS generator",
+        "backdrop-filter"
+      ],
+      "best_for": [
+        "frosted glass panels"
+      ],
+      "take": [
+        "glass CSS values"
+      ],
+      "avoid": [
+        "claiming MIT/free-commercial"
+      ],
+      "install_method": "copy generated CSS",
+      "verified_date": "2026-12-25",
+      "notes": "domain did not resolve in scripted check 2026-12-25"
+    },
+    {
+      "id": "haikei",
+      "name": "Haikei",
+      "url": "https://haikei.app",
+      "category": "small-effects",
+      "free": "true",
+      "licence": "Proprietary terms; outputs commercial, no credit",
+      "copyable_code": true,
+      "tech": [
+        "SVG/PNG generator"
+      ],
+      "best_for": [
+        "waves",
+        "blobs",
+        "gradients"
+      ],
+      "take": [
+        "SVG backgrounds"
+      ],
+      "avoid": [
+        "building similar generator"
+      ],
+      "install_method": "download SVG/PNG",
+      "verified_date": "2026-12-25",
+      "notes": "live-check advised"
+    },
+    {
+      "id": "bgjar",
+      "name": "BGJar",
+      "url": "https://bgjar.com",
+      "category": "small-effects",
+      "free": "partial",
+      "licence": "Free CC BY 4.0 attribution; paid removes",
+      "copyable_code": true,
+      "tech": [
+        "SVG generator"
+      ],
+      "best_for": [
+        "geometric SVG backgrounds"
+      ],
+      "take": [
+        "backgrounds with attribution"
+      ],
+      "avoid": [
+        "redistribution as-is"
+      ],
+      "install_method": "copy SVG/CSS",
+      "verified_date": "2026-12-25",
+      "notes": ""
+    },
+    {
+      "id": "svgbackgrounds",
+      "name": "SVGBackgrounds",
+      "url": "https://www.svgbackgrounds.com",
+      "category": "small-effects",
+      "free": "partial",
+      "licence": "Proprietary; free attribution, paid no attribution",
+      "copyable_code": true,
+      "tech": [
+        "SVG/CSS"
+      ],
+      "best_for": [
+        "patterns",
+        "backgrounds"
+      ],
+      "take": [
+        "premium patterns"
+      ],
+      "avoid": [
+        "redistribution without extended licence"
+      ],
+      "install_method": "copy CSS/SVG",
+      "verified_date": "2026-12-25",
+      "notes": "48 free reported"
+    },
+    {
+      "id": "animista",
+      "name": "Animista",
+      "url": "https://animista.net",
+      "category": "small-effects",
+      "free": "true",
+      "licence": "FreeBSD for generated CSS",
+      "copyable_code": true,
+      "tech": [
+        "CSS keyframes"
+      ],
+      "best_for": [
+        "entrance/attention animations"
+      ],
+      "take": [
+        "copy keyframes"
+      ],
+      "avoid": [
+        "dropping FreeBSD notice"
+      ],
+      "install_method": "copy/download CSS",
+      "verified_date": "2026-12-25",
+      "notes": ""
+    },
+    {
+      "id": "hover-css",
+      "name": "Hover.css",
+      "url": "https://ianlunn.github.io/Hover",
+      "category": "small-effects",
+      "free": "partial",
+      "licence": "MIT personal/open-source; commercial paid since v2.2.0",
+      "copyable_code": true,
+      "tech": [
+        "CSS/Sass/LESS"
+      ],
+      "best_for": [
+        "hover effects"
+      ],
+      "take": [
+        "hover patterns"
+      ],
+      "avoid": [
+        "free-commercial assumption"
+      ],
+      "install_method": "copy / npm",
+      "verified_date": "2026-12-25",
+      "notes": "major correction"
+    },
+    {
+      "id": "csshake",
+      "name": "CSShake",
+      "url": "https://github.com/elrumordelaluz/csshake",
+      "category": "small-effects",
+      "free": "true",
+      "licence": "MIT",
+      "copyable_code": true,
+      "tech": [
+        "CSS/Sass"
+      ],
+      "best_for": [
+        "shake animations"
+      ],
+      "take": [
+        "error/playful shake"
+      ],
+      "avoid": [
+        "reduced-motion handling yourself"
+      ],
+      "install_method": "copy / npm / CDN",
+      "verified_date": "2026-12-25",
+      "notes": "spelling CSShake"
+    },
+    {
+      "id": "lucide",
+      "name": "Lucide",
+      "url": "https://lucide.dev",
+      "category": "icons",
+      "free": "true",
+      "licence": "ISC; Feather-derived MIT",
+      "copyable_code": true,
+      "tech": [
+        "SVG",
+        "React/Vue/Svelte"
+      ],
+      "best_for": [
+        "outline UI icons"
+      ],
+      "take": [
+        "default icon set"
+      ],
+      "avoid": [
+        "dropping notices",
+        "brand icons removed"
+      ],
+      "install_method": "npm / copy SVG",
+      "verified_date": "2026-12-25",
+      "notes": "2,000+ reported"
+    },
+    {
+      "id": "iconify",
+      "name": "Iconify",
+      "url": "https://iconify.design",
+      "category": "icons",
+      "free": "true",
+      "licence": "Framework MIT; each icon set own licence",
+      "copyable_code": true,
+      "tech": [
+        "SVG",
+        "React/Vue/Svelte",
+        "API",
+        "Tailwind"
+      ],
+      "best_for": [
+        "any icon set one API"
+      ],
+      "take": [
+        "icon search/API"
+      ],
+      "avoid": [
+        "blanket-MIT assumption"
+      ],
+      "install_method": "components/API/SVG",
+      "verified_date": "2026-12-25",
+      "notes": "300,000+ official, not 200k"
+    },
+    {
+      "id": "lordicon",
+      "name": "Lordicon",
+      "url": "https://lordicon.com",
+      "category": "icons",
+      "free": "partial",
+      "licence": "Free with credit; PRO no attribution proprietary",
+      "copyable_code": true,
+      "tech": [
+        "Lottie",
+        "SVG/GIF/MP4"
+      ],
+      "best_for": [
+        "animated icons"
+      ],
+      "take": [
+        "animated icon embeds"
+      ],
+      "avoid": [
+        "standalone redistribution"
+      ],
+      "install_method": "embed/download",
+      "verified_date": "2026-12-25",
+      "notes": "49,000+ total, 9,700+ free"
+    },
+    {
+      "id": "undraw",
+      "name": "unDraw",
+      "url": "https://undraw.co",
+      "category": "illustrations",
+      "free": "true",
+      "licence": "unDraw custom licence, no attribution",
+      "copyable_code": false,
+      "tech": [
+        "SVG/PNG"
+      ],
+      "best_for": [
+        "empty states",
+        "onboarding scenes"
+      ],
+      "take": [
+        "downloaded illustrations"
+      ],
+      "avoid": [
+        "packs/competing service/AI training"
+      ],
+      "install_method": "download SVG/PNG",
+      "verified_date": "2026-12-25",
+      "notes": "no copyable code, asset download"
+    },
+    {
+      "id": "storyset",
+      "name": "Storyset",
+      "url": "https://storyset.com",
+      "category": "illustrations",
+      "free": "partial",
+      "licence": "Freepik: free with attribution; Premium removes",
+      "copyable_code": false,
+      "tech": [
+        "SVG/PNG",
+        "animated HTML/GIF"
+      ],
+      "best_for": [
+        "customisable scenes"
+      ],
+      "take": [
+        "illustrations with attribution"
+      ],
+      "avoid": [
+        "no-attribution free use"
+      ],
+      "install_method": "download",
+      "verified_date": "2026-12-25",
+      "notes": "asset download"
+    },
+    {
+      "id": "lottiefiles",
+      "name": "LottieFiles",
+      "url": "https://lottiefiles.com",
+      "category": "animation-assets",
+      "free": "partial",
+      "licence": "Per-animation; free Lottie Simple License reported",
+      "copyable_code": true,
+      "tech": [
+        "Lottie JSON/dotLottie",
+        "players"
+      ],
+      "best_for": [
+        "animated illustrations",
+        "loaders"
+      ],
+      "take": [
+        "JSON/embed per licence"
+      ],
+      "avoid": [
+        "assuming all free commercial"
+      ],
+      "install_method": "download JSON / embed",
+      "verified_date": "2026-12-25",
+      "notes": "800,000+ reported"
+    },
+    {
+      "id": "maxibestof",
+      "name": "Maxibestof.one",
+      "url": "https://maxibestof.one/colors/palettes",
+      "category": "palettes",
+      "free": "partial",
+      "licence": "No palette licence stated; Pro paid",
+      "copyable_code": false,
+      "tech": [
+        "web library",
+        "MCP"
+      ],
+      "best_for": [
+        "colour palettes",
+        "section/interaction reference"
+      ],
+      "take": [
+        "palette reference data"
+      ],
+      "avoid": [
+        "claiming licence in featured work"
+      ],
+      "install_method": "browse / MCP Pro",
+      "verified_date": "2026-12-25",
+      "notes": "23,100+ sites claim; inspiration, no code"
+    }
+  ],
+  "routing": {
+    "hero-text-effect": [
+      "reactbits",
+      "aceternity"
+    ],
+    "hero-background": [
+      "reactbits",
+      "shadertoy"
+    ],
+    "landing-sections": [
+      "magic-ui",
+      "hyperui"
+    ],
+    "app-micro-motion": [
+      "animate-ui",
+      "motion-primitives"
+    ],
+    "app-primitives": [
+      "shadcn-ui",
+      "animate-ui"
+    ],
+    "broad-motion-layer": [
+      "smoothui",
+      "animata"
+    ],
+    "ai-chat-ui": [
+      "kokonut-ui",
+      "smoothui"
+    ],
+    "scroll-choreography": [
+      "gsap",
+      "codrops"
+    ],
+    "award-interaction": [
+      "annnimate",
+      "osmo"
+    ],
+    "page-transition": [
+      "osmo",
+      "annnimate"
+    ],
+    "webgl-scene": [
+      "drei",
+      "threejs-examples"
+    ],
+    "shader-background": [
+      "shadertoy",
+      "reactbits"
+    ],
+    "slider-carousel": [
+      "smooothy",
+      "reactbits"
+    ],
+    "button": [
+      "uiverse",
+      "animata"
+    ],
+    "loader": [
+      "uiverse",
+      "lottiefiles"
+    ],
+    "shadow": [
+      "css-scan",
+      "neumorphism"
+    ],
+    "glass-card": [
+      "glassmorphism",
+      "reactdrops"
+    ],
+    "svg-background": [
+      "haikei",
+      "bgjar"
+    ],
+    "css-animation": [
+      "animista",
+      "csshake"
+    ],
+    "hover-effect": [
+      "hover-css",
+      "uiverse"
+    ],
+    "tailwind-sections": [
+      "hyperui",
+      "preline"
+    ],
+    "dashboard-ui": [
+      "flowbite",
+      "tailgrids"
+    ],
+    "rtl-dark-sections": [
+      "merakiui",
+      "hyperui"
+    ],
+    "icon": [
+      "lucide",
+      "iconify"
+    ],
+    "animated-icon": [
+      "lordicon",
+      "lottiefiles"
+    ],
+    "illustration": [
+      "undraw",
+      "storyset"
+    ],
+    "lottie": [
+      "lottiefiles",
+      "lordicon"
+    ],
+    "palette": [
+      "maxibestof",
+      "details-so"
+    ],
+    "premium-detail": [
+      "details-so",
+      "codrops"
+    ],
+    "landing-inspiration": [
+      "land-book",
+      "lapa-ninja"
+    ],
+    "app-flow-reference": [
+      "mobbin",
+      "refero"
+    ],
+    "award-inspiration": [
+      "awwwards",
+      "recent-design"
+    ],
+    "fast-options": [
+      "21st-dev",
+      "collect-ui"
+    ],
+    "playful-micro-interaction": [
+      "fancy-components",
+      "uselayouts"
+    ],
+    "unusual-portfolio-interaction": [
+      "skiper-ui",
+      "fancy-components"
+    ]
+  }
+}

@@ -2,3 +2,5 @@
 node_modules/
 dist/
 memory/project_memory.json
+# ~21 MB third-party scraped evidence, local-only archive, excluded from npm
+sources/import-2026-12-27/raw-archive/

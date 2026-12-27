@@ -48,3 +48,5 @@ A bold editorial landing viewport.
 
 ### MediaMonks
 - [DIRECT] MediaMonks → Drupal data-component attributes → Component System → Bind component declarations to declarative loading rules.
+
+> **External source routing:** [registry/component-sources.json](file:///Users/brak/Desktop/help ide/creative-os/registry/component-sources.json) (67 verified sources, 35 needs) · [component-source-registry.md](file:///Users/brak/Desktop/help ide/creative-os/libraries/uiux-skills/references/component-source-registry.md) · [components-library.md](file:///Users/brak/Desktop/help ide/creative-os/libraries/uiux-skills/references/components-library.md).

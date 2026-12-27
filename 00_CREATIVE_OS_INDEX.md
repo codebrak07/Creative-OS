@@ -141,3 +141,18 @@ Use the activation modes defined below to load the absolute minimum set of syste
 ## Benchmark Traceability
 
 No direct benchmark dependencies.
+
+---
+
+## 4. UI/UX Skills Pack (Imported 2026-12-27)
+
+Load on website/UI-UX tasks only (NOT always-load). Provenance & 214-file reconciliation: [sources/import-2026-12-27/PROVENANCE.md](file:///Users/brak/Desktop/help ide/creative-os/sources/import-2026-12-27/PROVENANCE.md).
+
+| Resource | Path | Retrieval | Notes |
+| :--- | :--- | :---: | :--- |
+| **UI/UX Master Brief** | [sources/import-2026-12-27/00-UIUX-MASTER.md](file:///Users/brak/Desktop/help ide/creative-os/sources/import-2026-12-27/00-UIUX-MASTER.md) | On-demand (UI/UX tasks only) | 11,379 bytes; distilled summary before pulling references |
+| **Award-Winning Websites Skill** | [libraries/uiux-skills/SKILL.md](file:///Users/brak/Desktop/help ide/creative-os/libraries/uiux-skills/SKILL.md) | Lazy | Entry point for 60 promoted references (motion, playbooks, Awwwards SOTD, components, copy) |
+| **Component Source Registry** | [registry/component-sources.json](file:///Users/brak/Desktop/help ide/creative-os/registry/component-sources.json) | Lazy | 67 verified sources, 35 routing needs (max 2/need), licence bright lines |
+| **Bounded Website Critique** | [review/bounded-website-critique/SKILL.md](file:///Users/brak/Desktop/help ide/creative-os/review/bounded-website-critique/SKILL.md) | Lazy | Capped 3-round critique protocol (user approval required beyond 3 rounds) |
+
+**Conflict Rules:** Obsidian-first + `<5%` accent stays default (60-30-10 = opt-in only). `tokens/35_DESIGN_TOKENS.json` untouched (`0.88–0.94` leading = optional hero override). Existing `components/` stays default (`component-sources.json` lives in `registry/`). Critique loop capped at 3 rounds.

@@ -1184,4 +1184,6 @@ Beauty alone is insufficient.
 ### Resn
 - [DIRECT] Resn: WebGL liquid timeline systems: Motion System: Map scroll progress ratios to custom cubic curves.
 
+> **See also:** [ayzz-motion-measured.md](file:///Users/brak/Desktop/help ide/creative-os/libraries/uiux-skills/references/ayzz-motion-measured.md) · [motion-recipes.md](file:///Users/brak/Desktop/help ide/creative-os/libraries/uiux-skills/references/motion-recipes.md).
+
 

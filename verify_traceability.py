@@ -16,7 +16,7 @@ def run_validation():
     md_files = []
     for root, dirs, files in os.walk(base_dir):
         parts = root.split(os.sep)
-        if "node_modules" in parts or "creative-os-mcp" in parts:
+        if "node_modules" in parts or "creative-os-mcp" in parts or "sources" in parts:
             continue
         for f in files:
             if f.endswith(".md"):

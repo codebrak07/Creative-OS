@@ -52,3 +52,5 @@ Standard web templates align all sections center-stage, resulting in boring, pre
 
 ### Bureau Borsche
 - [SECONDARY] Bureau Borsche → Text-only lists → Layout Patterns Library → List work portfolios in clean vertical tables.
+
+> **See also:** [layout-sections.md](file:///Users/brak/Desktop/help ide/creative-os/libraries/uiux-skills/references/layout-sections.md) · [topic-playbooks.md](file:///Users/brak/Desktop/help ide/creative-os/libraries/uiux-skills/references/topic-playbooks.md) (30 topic playbooks).

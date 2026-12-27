@@ -114,3 +114,5 @@ Final Score = (Average Base Score of Design, Usability, Creativity, Content) * C
 
 ### bureau_borsche
 - [SECONDARY] bureau_borsche → Radical typography restraint → Jury Simulator → Evaluate visual tension and alignment.
+
+> **Critique loop:** [bounded-website-critique/SKILL.md](file:///Users/brak/Desktop/help ide/creative-os/review/bounded-website-critique/SKILL.md) (capped at 3 rounds; extra rounds require user approval).

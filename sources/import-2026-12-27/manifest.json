@@ -1,0 +1,662 @@
+{
+  "name": "Creative OS UI/UX Skills Pack",
+  "prepared_for": "Aalekh Maheshwari",
+  "date": "2026-12-25",
+  "start_here": "creative-os-uiux-skills/00-UIUX-MASTER.md",
+  "file_count": 163,
+  "total_bytes": 20668777,
+  "files": [
+    {
+      "path": "creative-os-uiux-skills/00-UIUX-MASTER.md",
+      "bytes": 5653
+    },
+    {
+      "path": "creative-os-uiux-skills/README-FEED-TO-CREATIVE-OS.md",
+      "bytes": 2575
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/SKILL.md",
+      "bytes": 25296
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/skill.yaml",
+      "bytes": 363
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/awwwards-complete-archive.md",
+      "bytes": 20193
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/awwwards-patterns-and-failure-modes.md",
+      "bytes": 22002
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/awwwards-sources-and-limitations.md",
+      "bytes": 5525
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/awwwards-winner-deep-dives-a.md",
+      "bytes": 26681
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/awwwards-winner-deep-dives-b.md",
+      "bytes": 23512
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/ayzz-business-blueprint.md",
+      "bytes": 11420
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/ayzz-colour-type.md",
+      "bytes": 8184
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/ayzz-complete-archive.md",
+      "bytes": 19882
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/ayzz-components.md",
+      "bytes": 7951
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/ayzz-coverage-method.md",
+      "bytes": 7824
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/ayzz-evidence-counts.md",
+      "bytes": 15800
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/ayzz-motion-measured.md",
+      "bytes": 13845
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/ayzz-process-tools.md",
+      "bytes": 15601
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/ayzz-projects-chronology.md",
+      "bytes": 19198
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/ayzz-section-variants.md",
+      "bytes": 17255
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/ayzz-texture-depth.md",
+      "bytes": 15094
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/build-implementation.md",
+      "bytes": 23501
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/components-detail-core.md",
+      "bytes": 12231
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/components-detail-interaction.md",
+      "bytes": 17660
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/components-detail-sections.md",
+      "bytes": 11138
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/components-detail-utility.md",
+      "bytes": 13730
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/components-library.md",
+      "bytes": 20134
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/copy-conversion.md",
+      "bytes": 22750
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/creative-os.md",
+      "bytes": 4994
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/critique-loop.md",
+      "bytes": 8676
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/design-system.md",
+      "bytes": 25378
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/layout-sections.md",
+      "bytes": 24455
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/motion-recipes-load-type-pointer.md",
+      "bytes": 18155
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/motion-recipes-overlays-product-drag.md",
+      "bytes": 15469
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/motion-recipes-scroll-components.md",
+      "bytes": 15254
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/motion-recipes-transitions-surfaces.md",
+      "bytes": 15075
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/motion-recipes.md",
+      "bytes": 20161
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/process-workflow.md",
+      "bytes": 20289
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/qa-rubric.md",
+      "bytes": 39066
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/texture-depth-3d.md",
+      "bytes": 35382
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/topic-playbooks-brand-commerce.md",
+      "bytes": 18392
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/topic-playbooks-culture-audience.md",
+      "bytes": 17689
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/topic-playbooks-place-local.md",
+      "bytes": 17582
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/topic-playbooks-product-tech.md",
+      "bytes": 17978
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/topic-playbooks-trust-care.md",
+      "bytes": 17851
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/topic-playbooks.md",
+      "bytes": 16789
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/award_winning_websites/references/worked-examples.md",
+      "bytes": 38535
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/bounded_website_critique/SKILL.md",
+      "bytes": 5535
+    },
+    {
+      "path": "creative-os-uiux-skills/skills/bounded_website_critique/skill.yaml",
+      "bytes": 494
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/all-posts.json",
+      "bytes": 1683150
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/analyze1.py",
+      "bytes": 2901
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/analyze2.py",
+      "bytes": 1915
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/analyze2.txt",
+      "bytes": 35292
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/analyze3.py",
+      "bytes": 1610
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/analyze_understanding.py",
+      "bytes": 2872
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/awwwards-notes.md",
+      "bytes": 30607
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/coverage.md",
+      "bytes": 2257
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/deepening-notes.md",
+      "bytes": 39831
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/digest.py",
+      "bytes": 923
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/fetch_understanding.py",
+      "bytes": 1887
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/paginate.py",
+      "bytes": 2849
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/pagination-summary.json",
+      "bytes": 2738
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/records.json",
+      "bytes": 612929
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/select_media.py",
+      "bytes": 3897
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/selected-media.json",
+      "bytes": 73664
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/understanding-log.json",
+      "bytes": 176
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-01.json",
+      "bytes": 60389
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-02.json",
+      "bytes": 96299
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-03.json",
+      "bytes": 97587
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-04.json",
+      "bytes": 61787
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-05.json",
+      "bytes": 88755
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-06.json",
+      "bytes": 95776
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-07.json",
+      "bytes": 101154
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-08.json",
+      "bytes": 96967
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-09.json",
+      "bytes": 92557
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-10.json",
+      "bytes": 91415
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-11.json",
+      "bytes": 96209
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-12.json",
+      "bytes": 89307
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-13.json",
+      "bytes": 102543
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-14.json",
+      "bytes": 99660
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-15.json",
+      "bytes": 101587
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-16.json",
+      "bytes": 110564
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-17.json",
+      "bytes": 120684
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/posts-page-18.json",
+      "bytes": 42465
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-001-005.json",
+      "bytes": 47362
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-006-015.json",
+      "bytes": 104138
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-016-025.json",
+      "bytes": 94502
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-026-035.json",
+      "bytes": 96699
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-036-045.json",
+      "bytes": 98608
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-046-055.json",
+      "bytes": 91201
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-056-065.json",
+      "bytes": 83004
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-066-075.json",
+      "bytes": 84091
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-076-085.json",
+      "bytes": 76255
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-086-095.json",
+      "bytes": 100385
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-096-105.json",
+      "bytes": 88118
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-106-115.json",
+      "bytes": 93610
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-116-125.json",
+      "bytes": 84827
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-126-135.json",
+      "bytes": 89194
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-136-145.json",
+      "bytes": 88951
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-146-155.json",
+      "bytes": 83513
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-156-165.json",
+      "bytes": 70645
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-166-175.json",
+      "bytes": 74585
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-176-185.json",
+      "bytes": 88074
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-186-195.json",
+      "bytes": 71168
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-196-205.json",
+      "bytes": 70531
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-206-215.json",
+      "bytes": 60873
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw/understanding-216-216.json",
+      "bytes": 6822
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-001.json",
+      "bytes": 103783
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-002.json",
+      "bytes": 93553
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-003.json",
+      "bytes": 91682
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-004.json",
+      "bytes": 97896
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-005.json",
+      "bytes": 92607
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-006.json",
+      "bytes": 92276
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-007.json",
+      "bytes": 86884
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-008.json",
+      "bytes": 82139
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-009.json",
+      "bytes": 98178
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-010.json",
+      "bytes": 102030
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-011.json",
+      "bytes": 84548
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-012.json",
+      "bytes": 75866
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-013.json",
+      "bytes": 78444
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-014.json",
+      "bytes": 98421
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-015.json",
+      "bytes": 89368
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-016.json",
+      "bytes": 81702
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-017.json",
+      "bytes": 81757
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-018.json",
+      "bytes": 95474
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-019.json",
+      "bytes": 95048
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-020.json",
+      "bytes": 87702
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-021.json",
+      "bytes": 94090
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-022.json",
+      "bytes": 86624
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-023.json",
+      "bytes": 75903
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-024.json",
+      "bytes": 82343
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-025.json",
+      "bytes": 94357
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-026.json",
+      "bytes": 78719
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-027.json",
+      "bytes": 83468
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-028.json",
+      "bytes": 76369
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-029.json",
+      "bytes": 84587
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-030.json",
+      "bytes": 94048
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-031.json",
+      "bytes": 89246
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-032.json",
+      "bytes": 90942
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-033.json",
+      "bytes": 88586
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-034.json",
+      "bytes": 88977
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-035.json",
+      "bytes": 91454
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-036.json",
+      "bytes": 92084
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-037.json",
+      "bytes": 83371
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-038.json",
+      "bytes": 68330
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-039.json",
+      "bytes": 76548
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-040.json",
+      "bytes": 93276
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-041.json",
+      "bytes": 91685
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-042.json",
+      "bytes": 89814
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-043.json",
+      "bytes": 90329
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-044.json",
+      "bytes": 92765
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-045.json",
+      "bytes": 90728
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-046.json",
+      "bytes": 85206
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-047.json",
+      "bytes": 88523
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-048.json",
+      "bytes": 80351
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-049.json",
+      "bytes": 73694
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-050.json",
+      "bytes": 90676
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-051.json",
+      "bytes": 94735
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-052.json",
+      "bytes": 87270
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/batch-053.json",
+      "bytes": 82510
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/fetch_batches.py",
+      "bytes": 2928
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/inspected-unified.json",
+      "bytes": 5632693
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/queue.json",
+      "bytes": 433038
+    },
+    {
+      "path": "creative-os-uiux-skills/ayzz-analysis/raw2/records2.json",
+      "bytes": 3148596
+    }
+  ]
+}

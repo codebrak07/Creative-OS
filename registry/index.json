@@ -146,5 +146,17 @@
   "agencylike_ui": {
     "path": "strategy/agencylikeui.md",
     "tags": ["strategy", "motion", "agency", "storytelling", "scrollytelling", "reverse-engineering"]
+  },
+  "component_sources": {
+    "path": "registry/component-sources.json",
+    "tags": ["registry", "components", "sources", "licences", "routing"]
+  },
+  "uiux_skills": {
+    "path": "libraries/uiux-skills/SKILL.md",
+    "tags": ["skills", "uiux", "awwwards", "motion", "playbooks"]
+  },
+  "bounded_website_critique": {
+    "path": "review/bounded-website-critique/SKILL.md",
+    "tags": ["review", "critique", "qa", "bounded"]
   }
 }

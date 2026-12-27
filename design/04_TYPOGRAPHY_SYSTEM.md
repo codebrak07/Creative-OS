@@ -101,3 +101,5 @@ export function DisplayHeading({ children, className = '' }) {
 
 ### Bureau Borsche
 - [SECONDARY] Bureau Borsche: Serif heading pairings: Typography System: Select high-contrast display serif typography for editorial titles.
+
+> **Optional hero override:** `tokens/35_DESIGN_TOKENS.json` keeps display leading `1.05` as default; tight `0.88–0.94` leading is an optional display-hero override only (see [00-UIUX-MASTER.md](file:///Users/brak/Desktop/help ide/creative-os/sources/import-2026-12-27/00-UIUX-MASTER.md)).
