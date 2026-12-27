@@ -4,7 +4,7 @@
 [![npm](https://img.shields.io/npm/dt/@creative-os/core.svg)](https://www.npmjs.com/package/@creative-os/core)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://www.npmjs.com/package/@creative-os/core)
 
-> **Published on npm:** [`@creative-os/core`](https://www.npmjs.com/package/@creative-os/core?activeTab=versions) (v3.0.0)  
+> **Published on npm:** [`@creative-os/core`](https://www.npmjs.com/package/@creative-os/core?activeTab=versions) (v3.2.0)  
 > High-discipline, metadata-driven design and engineering framework, tokens, components, patterns, and MCP server.
 
 ```bash
