@@ -1,6 +1,6 @@
 {
   "name": "@creative-os/core",
-  "version": "3.2.2",
+  "version": "3.2.3",
   "description": "Creative OS — SOTD-tier design and engineering framework, tokens, components, patterns, and MCP server",
   "license": "MIT",
   "homepage": "https://github.com/codebrak07/Creative-OS#readme",
@@ -64,6 +64,7 @@
     "PROJECT_BRIEF_TEMPLATE.md",
     "knowledge_graph.json",
     "README.md",
+    "docs",
     "LICENSE",
     ".antigravityrules",
     ".claudecoderules",

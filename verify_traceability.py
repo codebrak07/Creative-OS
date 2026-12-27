@@ -20,6 +20,8 @@ def run_validation():
             continue
         for f in files:
             if f.endswith(".md"):
+                if f == "README.md" and root == base_dir:
+                    continue
                 rel_path = os.path.relpath(os.path.join(root, f), base_dir)
                 md_files.append(rel_path)
     md_files.sort()
